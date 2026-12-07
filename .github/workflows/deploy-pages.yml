@@ -9,6 +9,7 @@ on:
     types: [completed]
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -33,8 +34,26 @@ jobs:
         run: python scripts/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        id: upload
         with:
           path: dist
+      - name: Aguardar artefato na API do GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        run: |
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[] | select(.expired == false) | .id' |
+              grep -Fxq "$ARTIFACT_ID"; then
+              exit 0
+            fi
+            if (( attempt < 12 )); then
+              sleep 5
+            fi
+          done
+          echo "::error::O artefato github-pages ($ARTIFACT_ID) não apareceu na API após 12 tentativas."
+          exit 1
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
