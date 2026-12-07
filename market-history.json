@@ -909,5 +909,84 @@
       "finance_with_technology": 10,
       "market_context": 2
     }
+  },
+  {
+    "week": "2026-12-07",
+    "at": "2026-12-07T17:42:53+00:00",
+    "total": 22,
+    "technologies": {
+      "AWS": 5,
+      "Cloud": 8,
+      "GCP": 3,
+      "Azure": 2,
+      "Dados/BI": 19,
+      "SQL": 12,
+      "Crédito/Risco": 15,
+      "IA/ML": 13,
+      "Python": 11,
+      "Testes": 11,
+      "Linux": 3,
+      "Java": 5,
+      "Git": 3,
+      "Segurança": 13,
+      "Automação": 10,
+      "REST/APIs": 2,
+      "Troubleshooting/Produção": 8,
+      "Observabilidade": 2,
+      "Mensageria": 3,
+      "JavaScript/Node": 3,
+      "POO/Design": 1,
+      "Docker": 2,
+      "Microsserviços": 1
+    },
+    "technologyCompanies": {
+      "AWS": 1,
+      "Cloud": 3,
+      "GCP": 2,
+      "Azure": 1,
+      "Dados/BI": 8,
+      "SQL": 7,
+      "Crédito/Risco": 7,
+      "IA/ML": 6,
+      "Python": 6,
+      "Testes": 5,
+      "Linux": 2,
+      "Java": 2,
+      "Git": 1,
+      "Segurança": 5,
+      "Automação": 6,
+      "REST/APIs": 1,
+      "Troubleshooting/Produção": 5,
+      "Observabilidade": 2,
+      "Mensageria": 3,
+      "JavaScript/Node": 2,
+      "POO/Design": 1,
+      "Docker": 1,
+      "Microsserviços": 1
+    },
+    "companies": {
+      "PagBank": 9,
+      "XP": 3,
+      "ANBIMA": 1,
+      "Sicredi": 2,
+      "Creditas Soluções Financeiras": 2,
+      "Neon": 1,
+      "Asaas": 1,
+      "Banco ABC Brasil": 1,
+      "C6 Bank": 2
+    },
+    "areas": {
+      "Dados & Analytics": 11,
+      "Backend": 2,
+      "Segurança": 6,
+      "Engenharia de Software": 1,
+      "Governança & BI": 1,
+      "Produtos Financeiros": 1
+    },
+    "segments": {
+      "core_technology": 11,
+      "finance_with_technology": 10,
+      "market_context": 1
+    }
   }
 ]
