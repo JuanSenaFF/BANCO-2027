@@ -37,13 +37,15 @@ jobs:
         id: upload
         with:
           path: dist
+          name: github-pages-${{ github.run_attempt }}
       - name: Aguardar artefato na API do GitHub
         env:
           GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
           ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
         run: |
           for attempt in {1..12}; do
-            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME" \
               --jq '.artifacts[] | select(.expired == false) | .id' |
               grep -Fxq "$ARTIFACT_ID"; then
               exit 0
@@ -52,8 +54,10 @@ jobs:
               sleep 5
             fi
           done
-          echo "::error::O artefato github-pages ($ARTIFACT_ID) não apareceu na API após 12 tentativas."
+          echo "::error::O artefato $ARTIFACT_NAME ($ARTIFACT_ID) não apareceu na API após 12 tentativas."
           exit 1
       - name: Publicar
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
