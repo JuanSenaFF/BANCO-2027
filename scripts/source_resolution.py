@@ -21,6 +21,7 @@ from quality import (extract_jobposting, location_fields, norm, parse_json_ld,
 # Explicit employer aliases, never arbitrary company-name substring matches.
 GUPY_BOARDS = {
     'pagbank': 'pagseguro', 'pagseguro': 'pagseguro',
+    'itau': 'vemproitau', 'itau unibanco': 'vemproitau', 'banco itau': 'vemproitau',
     'anbima': 'anbima', 'grupo bancorbras': 'bancorbras', 'bancorbras': 'bancorbras',
     'via certa promotora': 'acertapromotora', 'banco bmg': 'bancobmg',
     'nuclea': 'nuclea', 'sicredi': 'sicredi', 'sicoob': 'sicoob',
