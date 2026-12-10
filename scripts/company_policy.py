@@ -24,7 +24,7 @@ class TargetCompany:
 # "discovery" companies are allowed when found, without an extra LinkedIn query.
 COMPANIES = (
     TargetCompany("Itaú", ("Itaú Unibanco", "Banco Itau"), "core"),
-    TargetCompany("Bradesco", search_tier="core"),
+    TargetCompany("Bradesco", ("Banco Bradesco", "Banco Bradesco S.A.", "Grupo Bradesco", "Bradesco Seguros", "Bradesco Seguros S.A."), search_tier="core"),
     TargetCompany("Santander", ("Santander Brasil",), "core"),
     TargetCompany("BTG Pactual", search_tier="core"),
     TargetCompany("Nubank", search_tier="core"),
@@ -32,7 +32,7 @@ COMPANIES = (
     TargetCompany("C6 Bank", search_tier="core"),
     TargetCompany("XP", ("XP Inc.",), "core"),
     TargetCompany("Safra"),
-    TargetCompany("Mercado Pago", search_tier="core"),
+    TargetCompany("Mercado Pago", ("Mercado Livre / Mercado Pago",), search_tier="core"),
     TargetCompany("Stone", search_tier="core"),
     TargetCompany("PagBank", (
         "PagSeguro", "PagSeguro PagBank",
