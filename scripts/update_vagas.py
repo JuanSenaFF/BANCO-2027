@@ -117,6 +117,7 @@ LINKEDIN_KEYWORDS = [
 LINKEDIN_PRIORITY_COMPANIES = list(CORE_PRIORITY_COMPANIES)
 
 GUPY_CAREERS = [
+    "https://vemproitau.gupy.io/",
     "https://pagseguro.gupy.io/",
     "https://anbima.gupy.io/",
     "https://bancorbras.gupy.io/",
@@ -137,9 +138,9 @@ GUPY_CAREERS = [
 
 LEVER_BOARDS = ["https://jobs.lever.co/pismo"]
 SITEMAPS = ["https://remotar.com.br/sitemap.xml", "https://querovagastech.com.br/sitemap.xml"]
-ITAU_CAREERS = "https://carreiras.itau.com.br/busca-de-vagas"
+ITAU_CAREERS = "https://carreiras.itau.com.br/"
 SANTANDER_WORKDAY = "https://santander.wd3.myworkdayjobs.com"
-SANTANDER_SEARCHES = ("IT Analyst I", "Software Engineer Junior", "Data Analyst I", "Desenvolvedor Junior", "Analista Tecnologia Jr")
+SANTANDER_SEARCHES = ("IT Analyst I", "Software Engineer Junior", "Data Analyst I", "Desenvolvedor Junior", "Analista Tecnologia Jr", "Analista de Sistemas", "Analista de Dados", "Software Engineer", "Tecnologia")
 GOOGLE_CAREERS = "https://www.google.com/about/careers/applications/jobs/results/"
 
 TAG_PATTERNS = {
@@ -430,13 +431,13 @@ def workday_urls() -> list[str]:
         offset = 0
         while offset < 100:
             try:
-                response = SESSION.post(endpoint, json={"appliedFacets": {}, "limit": 20,
+                response = SESSION.post(endpoint, headers={"Accept": "application/json", "Content-Type": "application/json", "Origin": SANTANDER_WORKDAY, "Referer": SANTANDER_WORKDAY + "/pt-BR/SantanderCareers"}, json={"appliedFacets": {}, "limit": 20,
                                                         "offset": offset, "searchText": query}, timeout=TIMEOUT)
                 response.raise_for_status()
                 payload = response.json()
             except (requests.RequestException, ValueError) as exc:
                 OFFICIAL_DISCOVERY_REPORT.setdefault("errors", []).append({
-                    "company": "Santander", "provider": "company", "query": query, "error": type(exc).__name__})
+                    "company": "Santander", "provider": "company", "query": query, "error": f"HTTP {exc.response.status_code}" if getattr(exc, "response", None) is not None else type(exc).__name__})
                 break
             records = payload.get("jobPostings", [])
             for row in records:
@@ -527,7 +528,11 @@ def fetch_page(url: str) -> tuple[BeautifulSoup | None, dict | None]:
         FETCH_FAILURES[url] = f"fetch_{r.status_code}" if r is not None else "fetch_unavailable"
         return None, None
     soup = BeautifulSoup(r.text, "html.parser")
-    return soup, extract_jobposting(soup)
+    posting = extract_jobposting(soup)
+    if parsed.hostname in {"bradesco.csod.com", "bradesco.inhire.app", "mercadolibre.eightfold.ai"} and not posting:
+        FETCH_FAILURES[url] = "fetch_missing_structured_detail"
+        return None, None
+    return soup, posting
 
 
 def text_from_posting(posting: dict | None, soup: BeautifulSoup | None) -> str:
@@ -757,12 +762,19 @@ def discover_urls() -> list[str]:
     out = []
     # Strongest evidence first. LinkedIn remains useful for discovering a job,
     # but an official ATS candidate wins when both represent the same posting.
-    for bucket in [official_ats_urls(), official_company_urls(), workday_urls(), google_careers_urls(), gupy_urls(), lever_urls(), extra_company_urls(), linkedin_urls(), other_source_urls()]:
+    for bucket in [official_ats_urls(), extra_bank_urls(), gupy_urls(), workday_urls(), google_careers_urls(), lever_urls(), extra_company_urls(), linkedin_urls(), other_source_urls()]:
         for u in bucket:
             if u not in out:
                 out.append(u)
     print(f"[info] URLs candidatas totais: {len(out)}")
     return out
+
+
+def extra_bank_urls() -> list[str]:
+    from extra_bank_sources import discover_extra
+    rows, health = discover_extra(timeout=TIMEOUT)
+    OFFICIAL_DISCOVERY_REPORT["priorityBankBoards"] = health
+    return list(rows)
 
 
 def extra_company_urls() -> list[str]:
@@ -789,7 +801,10 @@ def discovery_rows(urls: list[str]) -> list[dict]:
         host = urlparse(url).hostname or ""
         source = ("Itaú Careers" if host == "carreiras.itau.com.br" else
                   "Santander Workday" if host == "santander.wd3.myworkdayjobs.com" else
-                  "Google Careers" if host == "www.google.com" else provider)
+                  "Google Careers" if host == "www.google.com" else
+                  "Bradesco Cornerstone" if host == "bradesco.csod.com" else
+                  "Bradesco Inhire" if host == "bradesco.inhire.app" else
+                  "Mercado Livre Eightfold" if host == "mercadolibre.eightfold.ai" else provider)
         rows.append({"url": url, "source": source, "bucket": bucket})
     return rows
 
@@ -865,7 +880,7 @@ def main() -> int:
             audit.records[url]["fetchMs"] = elapsed_ms
             if not soup and not posting:
                 failure = FETCH_FAILURES.get(url, "fetch_empty")
-                audit.mark(url, "retry" if failure in {"fetch_429", "fetch_500", "fetch_502", "fetch_503", "fetch_504"}
+                audit.mark(url, "retry" if failure in {"fetch_429", "fetch_500", "fetch_502", "fetch_503", "fetch_504", "fetch_missing_structured_detail"}
                            else "fetch_failed", failure)
                 continue
             title = title_from(posting, soup)
