@@ -41,6 +41,7 @@ OFFICIAL_BOARDS = (
     Board("Neon", "lever", "neon"),
     Board("CloudWalk", "lever", "cloudwalk"),
     Board("Banco BV", "lever", "bv"),
+    Board("Banco PAN", "greenhouse", "bancopan"),
 )
 
 
@@ -64,7 +65,9 @@ _KNOWN_SOURCES = {
     for board in OFFICIAL_BOARDS
 }
 _KNOWN_SOURCES.update({
-    company_identity("Itaú"): SourceConfig("Itaú", "company", "https://carreiras.itau.com.br/busca-de-vagas", None, "paginated_results", "jobposting_page"),
+    company_identity("Itaú"): SourceConfig("Itaú", "gupy", "https://vemproitau.gupy.io/", "vemproitau", "public_board", "jobposting_page"),
+    company_identity("Bradesco"): SourceConfig("Bradesco", "company", "https://bradesco.csod.com/ux/ats/careersite/1/home?c=bradesco", None, "public_ats_discovery", "jobposting_page"),
+    company_identity("Mercado Pago"): SourceConfig("Mercado Pago", "company", "https://mercadolibre.eightfold.ai/careers", None, "public_ats_discovery", "jobposting_page"),
     company_identity("Santander"): SourceConfig("Santander", "company", "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers", None, "workday_public_search", "workday_public_detail"),
     company_identity("Google"): SourceConfig("Google", "company", "https://www.google.com/about/careers/applications/jobs/results/", None, "public_search", "public_careers_page"),
     company_identity("Microsoft"): SourceConfig("Microsoft", "company", "https://careers.microsoft.com/v2/global/en/locations/sao-paulo.html", None, "public_location_list", "public_location_list"),
@@ -123,6 +126,9 @@ PROVIDER_PRIORITY = {
 
 OFFICIAL_COMPANY_HOSTS = {
     "carreiras.itau.com.br",
+    "bradesco.csod.com",
+    "bradesco.inhire.app",
+    "mercadolibre.eightfold.ai",
     "santander-brasil.interviewhr.com",
     "fitbank.vagas.solides.com.br",
     "santander.wd3.myworkdayjobs.com",
