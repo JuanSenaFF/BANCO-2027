@@ -1066,5 +1066,81 @@
       "core_technology": 10,
       "finance_with_technology": 11
     }
+  },
+  {
+    "week": "2026-12-21",
+    "at": "2026-12-21T19:50:15+00:00",
+    "total": 21,
+    "technologies": {
+      "IA/ML": 10,
+      "Crédito/Risco": 10,
+      "Azure": 3,
+      "Python": 11,
+      "SQL": 11,
+      "Dados/BI": 18,
+      "Cloud": 8,
+      "GCP": 3,
+      "AWS": 5,
+      "Java": 5,
+      "Git": 3,
+      "Linux": 4,
+      "Testes": 10,
+      "Segurança": 12,
+      "Automação": 10,
+      "REST/APIs": 3,
+      "Mensageria": 5,
+      "Troubleshooting/Produção": 9,
+      "Observabilidade": 3,
+      "JavaScript/Node": 3,
+      "POO/Design": 1,
+      "Microsserviços": 1,
+      "Docker": 2
+    },
+    "technologyCompanies": {
+      "IA/ML": 5,
+      "Crédito/Risco": 6,
+      "Azure": 2,
+      "Python": 5,
+      "SQL": 6,
+      "Dados/BI": 7,
+      "Cloud": 4,
+      "GCP": 2,
+      "AWS": 2,
+      "Java": 2,
+      "Git": 1,
+      "Linux": 3,
+      "Testes": 5,
+      "Segurança": 6,
+      "Automação": 5,
+      "REST/APIs": 2,
+      "Mensageria": 3,
+      "Troubleshooting/Produção": 6,
+      "Observabilidade": 3,
+      "JavaScript/Node": 2,
+      "POO/Design": 1,
+      "Microsserviços": 1,
+      "Docker": 1
+    },
+    "companies": {
+      "PagBank": 8,
+      "XP": 2,
+      "ANBIMA": 1,
+      "Sicredi": 3,
+      "Creditas Soluções Financeiras": 2,
+      "Banco Inter": 1,
+      "Asaas": 1,
+      "Banco ABC Brasil": 3
+    },
+    "areas": {
+      "Dados & Analytics": 11,
+      "Backend": 2,
+      "Segurança": 6,
+      "Engenharia de Software": 1,
+      "Produtos Financeiros": 1
+    },
+    "segments": {
+      "core_technology": 12,
+      "finance_with_technology": 9
+    }
   }
 ]
