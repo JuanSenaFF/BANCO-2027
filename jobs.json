@@ -1,20 +1,20 @@
 {
   "meta": {
-    "catalogBuiltAt": "2026-12-21T19:50:15+00:00",
+    "catalogBuiltAt": "2026-12-22T17:23:21+00:00",
     "total": 166,
-    "added": 1,
+    "added": 0,
     "verificationAttempted": 54,
-    "lastCheckAttemptAt": "2026-12-21T19:50:15+00:00",
-    "verificationConfirmed": 21,
-    "updatedAt": "2026-12-21T19:40:07Z",
+    "lastCheckAttemptAt": "2026-12-22T17:23:21+00:00",
+    "verificationConfirmed": 20,
+    "updatedAt": "2026-12-22T17:23:06Z",
     "included": 151,
     "excluded": 15,
-    "discovered": 3352,
-    "candidateUrls": 3352,
+    "discovered": 3262,
+    "candidateUrls": 3262,
     "validated": 111,
-    "rejected": 10,
+    "rejected": 8,
     "rejectionReasons": {
-      "URL/ID já existente": 10
+      "URL/ID já existente": 8
     },
     "needsReview": 14,
     "pendingValidation": 51,
@@ -23,12 +23,12 @@
     "officialCoveragePct": 49.0,
     "requirementsNormalization": {
       "schemaVersion": 2,
-      "total": 1836,
-      "mandatory": 1223,
+      "total": 1831,
+      "mandatory": 1218,
       "differential": 511,
       "eliminatory": 102,
-      "technicalMapped": 1035,
-      "unmapped": 415
+      "technicalMapped": 1033,
+      "unmapped": 413
     },
     "catalogRetiredAt": "2026-09-24T03:45:14+00:00",
     "catalogRetired": 1,
@@ -44,9 +44,9 @@
         "technology_differential": 2
       },
       "alignments": {
-        "target": 121,
+        "target": 120,
         "other_stack": 8,
-        "context": 18,
+        "context": 19,
         "adjacent": 19
       },
       "geographies": {
@@ -66,124 +66,119 @@
     },
     "sourceResolution": {
       "review_required": 1,
-      "pending": 30,
+      "pending": 28,
       "resolved": 3,
-      "fetch_failed": 1
+      "fetch_failed": 3
     },
-    "collectionAdded": 11,
+    "collectionAdded": 8,
     "collectionFunnel": {
-      "discovered": 3352,
-      "scheduled_for_scan": 3292,
-      "scanned": 3292,
-      "not_scanned": 49,
+      "discovered": 3262,
+      "scheduled_for_scan": 375,
+      "scanned": 375,
+      "not_scanned": 7,
       "outcomes": {
-        "rejected": 3081,
-        "already_known": 9,
-        "accepted": 11,
-        "retry": 200,
+        "rejected": 2941,
+        "already_known": 8,
+        "accepted": 8,
+        "retry": 296,
         "duplicate": 2,
-        "not_scanned": 49
+        "not_scanned": 7
       },
       "reasons": {
-        "entry_level_unconfirmed": 631,
-        "role_irrelevant": 135,
-        "seniority_conflict": 816,
-        "url_already_known": 9,
-        "requirements_insufficient": 2,
-        "qualified_for_catalog": 11,
-        "requirements_quality_conflict": 2,
+        "recent_rejection": 2870,
+        "entry_level_unconfirmed": 11,
+        "seniority_conflict": 28,
+        "url_already_known": 8,
+        "qualified_for_catalog": 8,
         "geography_review": 5,
         "requirements_review": 5,
+        "fetch_429": 286,
         "duplicate_url": 2,
-        "company_missing": 1490,
-        "outside_geography": 2,
-        "technical_tags_insufficient": 1,
-        "fetch_429": 190,
-        "company_not_target": 2,
-        "source_budget_exhausted": 49
+        "company_missing": 26,
+        "role_irrelevant": 5,
+        "outside_geography": 1,
+        "source_budget_exhausted": 7
       },
-      "validatedThisRun": 1,
-      "publishedThisRun": 1,
+      "validatedThisRun": 0,
+      "publishedThisRun": 0,
       "confirmedThisRun": 0
     },
     "collectionSourceFunnel": {
       "greenhouse": {
-        "rejected": 870,
+        "rejected": 879,
         "already_known": 4,
-        "accepted": 10,
+        "accepted": 8,
         "retry": 2,
-        "discovered": 886,
-        "scanned": 882,
-        "qualified": 10,
-        "conversionPct": 1.1,
-        "averageFetchMs": 28
+        "discovered": 893,
+        "scanned": 29,
+        "qualified": 8,
+        "conversionPct": 27.6,
+        "averageFetchMs": 3
       },
       "ashby": {
-        "rejected": 92,
-        "discovered": 92,
-        "scanned": 92,
+        "rejected": 88,
+        "discovered": 88,
+        "scanned": 3,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 44
+        "averageFetchMs": 1
       },
       "lever": {
-        "rejected": 14,
-        "discovered": 14,
-        "scanned": 14,
+        "rejected": 16,
+        "discovered": 16,
+        "scanned": 2,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 6
+        "averageFetchMs": 1
+      },
+      "Santander Workday": {
+        "retry": 57,
+        "discovered": 57,
+        "scanned": 57,
+        "qualified": 0,
+        "conversionPct": 0.0,
+        "averageFetchMs": 71
       },
       "Google Careers": {
         "retry": 2,
         "rejected": 9,
         "duplicate": 2,
         "discovered": 13,
-        "scanned": 11,
+        "scanned": 2,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 1457
+        "averageFetchMs": 470
       },
       "gupy": {
-        "already_known": 5,
-        "rejected": 1919,
+        "already_known": 4,
+        "rejected": 1922,
         "retry": 6,
-        "discovered": 1930,
-        "scanned": 1925,
+        "discovered": 1932,
+        "scanned": 51,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 1430
+        "averageFetchMs": 1090
       },
       "company": {
-        "rejected": 28,
-        "discovered": 28,
-        "scanned": 28,
+        "rejected": 27,
+        "discovered": 27,
+        "scanned": 2,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 1478
+        "averageFetchMs": 594
       },
       "linkedin": {
-        "rejected": 149,
-        "accepted": 1,
-        "retry": 187,
-        "not_scanned": 49,
-        "discovered": 386,
-        "scanned": 337,
-        "qualified": 1,
-        "conversionPct": 0.3,
-        "averageFetchMs": 5345
-      },
-      "Santander Workday": {
-        "retry": 3,
-        "discovered": 3,
-        "scanned": 3,
+        "retry": 229,
+        "not_scanned": 7,
+        "discovered": 236,
+        "scanned": 229,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 320
+        "averageFetchMs": 0
       }
     },
     "sourceHealth": {
-      "updatedAt": "2026-12-21T19:50:14.037594+00:00",
+      "updatedAt": "2026-12-22T17:23:19.710232+00:00",
       "sources": [
         {
           "id": "api_br",
@@ -219,7 +214,7 @@
           "id": "adzuna_br",
           "enabled": true,
           "health_status": "degraded",
-          "last_success_at": "2026-12-21T19:50:13.647322+00:00",
+          "last_success_at": "2026-12-22T17:23:19.531629+00:00",
           "metadata": {
             "role": "discovery",
             "confidence": "medium",
@@ -228,15 +223,15 @@
             "qualified_yield": 0,
             "transport_health": "healthy",
             "requires_terms_review": true,
-            "consecutive_zero_yield": 33
+            "consecutive_zero_yield": 34
           }
         }
       ]
     },
     "collectionRequestPolicy": {
-      "network_requests": 2158,
-      "rate_limited": 3,
-      "cooldown_skips": 286
+      "network_requests": 97,
+      "rate_limited": 2,
+      "cooldown_skips": 384
     },
     "companySourceCoverage": {
       "total": 67,
@@ -14692,7 +14687,7 @@
           "transferable": false
         }
       ],
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "validationState": "review",
       "confidenceLabel": "Baixa",
@@ -14731,7 +14726,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "review_required",
-        "checkedAt": "2026-12-21T19:50:16.173715+00:00",
+        "checkedAt": "2026-12-22T17:23:21.319316+00:00",
         "discoveryUrl": "https://br.linkedin.com/jobs/view/engenheiro-a-de-software-junior-full-stack-it-accounting-clients-finance-report-at-btg-pactual-4462892770/",
         "candidates": [
           {
@@ -15053,7 +15048,7 @@
           "transferable": false
         }
       ],
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "validationState": "review",
       "confidenceLabel": "Baixa",
@@ -15095,7 +15090,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:16.542008+00:00",
+        "checkedAt": "2026-12-22T17:23:21.714114+00:00",
         "discoveryUrl": "https://br.linkedin.com/jobs/view/engenharia-de-software-back-end-assistente-e-j%C3%BAnior-vaga-exclusiva-para-pcd-at-xp-inc-4310494599/",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -17296,7 +17291,7 @@
       "source": "https://pagseguro.gupy.io/jobs/11175121",
       "key": "linkedin:4418200168",
       "firstSeenAt": null,
-      "lastVerifiedAt": "2026-12-21T19:50:22+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:32+00:00",
       "duplicateOf": null,
       "excluded": false,
       "qualityScore": 93,
@@ -17480,7 +17475,7 @@
           "transferable": false
         }
       ],
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "validationState": "confirmed",
       "confidenceLabel": "Alta",
@@ -23177,7 +23172,7 @@
       "lastVerifiedAt": null,
       "duplicateOf": null,
       "excluded": false,
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "requirementsStructured": [
@@ -26679,7 +26674,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -26980,7 +26975,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:16.703507+00:00",
+        "checkedAt": "2026-12-22T17:23:21.893731+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4726054005?gh_jid=4726054005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -28074,7 +28069,7 @@
       "auto": true,
       "key": "linkedin:4468935647",
       "firstSeenAt": "2026-09-24T03:44:05Z",
-      "lastVerifiedAt": "2026-12-21T19:50:22+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:32+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/10246849",
@@ -28122,7 +28117,7 @@
         "reason": "Empresa, título e requisitos correspondentes; fonte confirmada",
         "url": "https://pagseguro.gupy.io/jobs/10246849"
       },
-      "lastCheckedAt": "2026-12-21T19:50:22+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "duplicateOf": null,
       "qualityScore": 93,
@@ -28713,7 +28708,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -28844,7 +28839,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:16.845622+00:00",
+        "checkedAt": "2026-12-22T17:23:22.066471+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4723994005?gh_jid=4723994005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -29535,7 +29530,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -29885,7 +29880,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:16.851436+00:00",
+        "checkedAt": "2026-12-22T17:23:22.070853+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4739789005?gh_jid=4739789005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -29954,14 +29949,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:16.858180+00:00",
+        "checkedAt": "2026-12-22T17:23:22.075833+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/stone/jobs/8010055003",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -30234,14 +30229,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.070821+00:00",
+        "checkedAt": "2026-12-22T17:23:22.283910+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/stone/jobs/7827757003",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 70,
       "confidenceLabel": "Média",
@@ -30519,7 +30514,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:32+00:00",
       "verificationReason": "HTTP 403; não confirma encerramento",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -30765,7 +30760,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.116763+00:00",
+        "checkedAt": "2026-12-22T17:23:22.317941+00:00",
         "discoveryUrl": "https://carreiras.btgpactual.com/vagas?gh_jid=6164513004",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -30862,7 +30857,7 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.148357+00:00",
+        "checkedAt": "2026-12-22T17:23:22.340224+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8774288002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -30872,7 +30867,7 @@
       "sourceAliases": [
         "linkedin:4462487120"
       ],
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -31348,14 +31343,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.153732+00:00",
+        "checkedAt": "2026-12-22T17:23:22.344254+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8867814002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -31642,14 +31637,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.171316+00:00",
+        "checkedAt": "2026-12-22T17:23:22.357334+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8836938002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -32051,14 +32046,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.187013+00:00",
+        "checkedAt": "2026-12-22T17:23:22.369929+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8811996002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -32335,14 +32330,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.204770+00:00",
+        "checkedAt": "2026-12-22T17:23:22.382830+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8843085002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -33193,14 +33188,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.218709+00:00",
+        "checkedAt": "2026-12-22T17:23:22.392951+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8839562002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -33532,7 +33527,7 @@
       "auto": true,
       "key": "job-boards.greenhouse.io/xpinc/jobs/7927229002",
       "firstSeenAt": "2026-10-13T12:31:35Z",
-      "lastVerifiedAt": "2026-12-21T19:50:17.230386+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:22.401411+00:00",
       "sources": [
         {
           "url": "https://job-boards.greenhouse.io/xpinc/jobs/7927229002",
@@ -33546,7 +33541,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-21T19:50:17.230386+00:00",
+        "checkedAt": "2026-12-22T17:23:22.401411+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/7927229002",
         "candidates": [
           {
@@ -33565,7 +33560,7 @@
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:17.230386+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:22.401411+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -33905,14 +33900,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.284881+00:00",
+        "checkedAt": "2026-12-22T17:23:22.440032+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8147533002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -34254,14 +34249,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.286359+00:00",
+        "checkedAt": "2026-12-22T17:23:22.441186+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8875109002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -34715,7 +34710,7 @@
       "auto": true,
       "key": "job-boards.greenhouse.io/xpinc/jobs/8639452002",
       "firstSeenAt": "2026-10-13T12:31:35Z",
-      "lastVerifiedAt": "2026-12-21T19:50:17.301367+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:22.452141+00:00",
       "sources": [
         {
           "url": "https://job-boards.greenhouse.io/xpinc/jobs/8639452002",
@@ -34729,7 +34724,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-21T19:50:17.301367+00:00",
+        "checkedAt": "2026-12-22T17:23:22.452141+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8639452002",
         "candidates": [
           {
@@ -34748,7 +34743,7 @@
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:17.301367+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:22.452141+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -35042,14 +35037,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.344745+00:00",
+        "checkedAt": "2026-12-22T17:23:22.482380+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8802620002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 58,
       "confidenceLabel": "Baixa",
@@ -35226,14 +35221,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.357106+00:00",
+        "checkedAt": "2026-12-22T17:23:22.491396+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4733675005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 53,
       "confidenceLabel": "Baixa",
@@ -37106,13 +37101,13 @@
       "excluded": false,
       "validationState": "pending",
       "sourceResolution": {
-        "state": "pending",
-        "checkedAt": "2026-12-21T19:50:17.585014+00:00",
+        "state": "fetch_failed",
+        "checkedAt": "2026-12-22T17:23:22.738756+00:00",
         "discoveryUrl": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/SAO-PAULO/IT-Analyst-I--QA-_Req1615266",
         "candidates": [],
-        "reason": "Nenhuma correspondência suficiente no Workday"
+        "reason": "Detalhes Workday inacessíveis; unicidade não confirmada"
       },
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "HTTP 429; não confirma encerramento",
       "duplicateOf": null,
       "qualityScore": 60,
@@ -37546,7 +37541,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:12072812",
       "firstSeenAt": "2026-10-13T12:53:36Z",
-      "lastVerifiedAt": "2026-12-21T19:50:23+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:33+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/12072812",
@@ -37559,7 +37554,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 98,
       "confidenceLabel": "Alta",
@@ -37824,7 +37819,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:11441939",
       "firstSeenAt": "2026-10-13T12:53:36Z",
-      "lastVerifiedAt": "2026-12-21T19:50:23+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:33+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/11441939",
@@ -37837,7 +37832,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:23+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -39798,7 +39793,7 @@
       "auto": true,
       "key": "linkedin:4461939235",
       "firstSeenAt": "2026-10-13T18:17:19Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:33+00:00",
       "sources": [
         {
           "url": "https://anbima.gupy.io/jobs/12378629",
@@ -39836,7 +39831,7 @@
         "reason": "Empresa, título e requisitos correspondentes; fonte confirmada",
         "url": "https://anbima.gupy.io/jobs/12378629"
       },
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "duplicateOf": null,
       "qualityScore": 98,
@@ -42222,13 +42217,13 @@
       "excluded": false,
       "validationState": "pending",
       "sourceResolution": {
-        "state": "pending",
-        "checkedAt": "2026-12-21T19:50:20.175271+00:00",
+        "state": "fetch_failed",
+        "checkedAt": "2026-12-22T17:23:28.454432+00:00",
         "discoveryUrl": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/SAO-PAULO/IT-Analyst-I--Suporte-_Req1627188",
         "candidates": [],
-        "reason": "Nenhuma correspondência suficiente no Workday"
+        "reason": "Detalhes Workday inacessíveis; unicidade não confirmada"
       },
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "HTTP 429; não confirma encerramento",
       "duplicateOf": null,
       "qualityScore": 60,
@@ -43315,12 +43310,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:20.175335+00:00",
+        "checkedAt": "2026-12-22T17:23:30.109035+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4712934005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -44089,7 +44084,7 @@
       "company": "Sicredi",
       "role": "Assistente de Desenvolvimento do Cooperativismo - São José do Rio Preto - SP",
       "level": "Júnior / entrada",
-      "status": "Ativa",
+      "status": "Encerrada",
       "statusRaw": "Coleta automática em 2026-10-22 — Gupy",
       "area": "Engenharia de Software",
       "stack": "Dados / BI",
@@ -44115,12 +44110,7 @@
         "Facilidade para falar em público e conduzir apresentações;",
         "Conhecimento em planejamento e execução de programas educacionais;",
         "Capacidade de organizar capacitações, eventos, encontros e fóruns;",
-        "Conhecimento em metodologias de ensino e aprendizagem;",
-        "Noções de marketing, comunicação e produção de materiais institucionais;",
-        "Organização para acompanhamento de cronogramas, orçamentos, documentos e relatórios;",
-        "Conhecimento intermediário no Pacote Office, especialmente Excel e PowerPoint;",
-        "Boa redação para elaboração de comunicados, apresentações e relatórios;",
-        "Disponibilidade para participar de atividades externas e eventos, quando necessário."
+        "Conhecimento em metodologias de ensino e aprendizagem;"
       ],
       "requirementsExtractionMethod": "section",
       "responsibilities": [
@@ -44178,7 +44168,7 @@
       "auto": true,
       "key": "sicredi.gupy.io:12766553",
       "firstSeenAt": "2026-10-22T14:51:59Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:33+00:00",
       "sources": [
         {
           "url": "https://sicredi.gupy.io/jobs/12766553",
@@ -44189,10 +44179,10 @@
         }
       ],
       "excluded": false,
-      "validationState": "confirmed",
+      "validationState": "closed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
-      "verificationReason": "JobPosting correspondente e válido",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
+      "verificationReason": "Prazo expirado",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
       "requirementsStructured": [
@@ -44433,112 +44423,6 @@
         {
           "text": "Conhecimento em metodologias de ensino e aprendizagem;",
           "position": 13,
-          "source": "description",
-          "mandatory": true,
-          "requirementType": "mandatory",
-          "category": "other",
-          "skill": null,
-          "subskill": null,
-          "skills": [],
-          "profileSkillIds": [],
-          "unmappedSkillCount": 0,
-          "relation": "single",
-          "level": null,
-          "levelLabel": null,
-          "minYears": null,
-          "transferable": false
-        },
-        {
-          "text": "Noções de marketing, comunicação e produção de materiais institucionais;",
-          "position": 14,
-          "source": "description",
-          "mandatory": true,
-          "requirementType": "mandatory",
-          "category": "technical",
-          "skill": "Produção",
-          "subskill": "Troubleshooting",
-          "skills": [
-            {
-              "skill": "Produção",
-              "subskill": "Troubleshooting",
-              "profileSkillId": "prod"
-            }
-          ],
-          "profileSkillIds": [
-            "prod"
-          ],
-          "unmappedSkillCount": 0,
-          "relation": "single",
-          "level": 1,
-          "levelLabel": "básico",
-          "minYears": null,
-          "transferable": true
-        },
-        {
-          "text": "Organização para acompanhamento de cronogramas, orçamentos, documentos e relatórios;",
-          "position": 15,
-          "source": "description",
-          "mandatory": true,
-          "requirementType": "mandatory",
-          "category": "behavioral",
-          "skill": null,
-          "subskill": null,
-          "skills": [],
-          "profileSkillIds": [],
-          "unmappedSkillCount": 0,
-          "relation": "single",
-          "level": null,
-          "levelLabel": null,
-          "minYears": null,
-          "transferable": true
-        },
-        {
-          "text": "Conhecimento intermediário no Pacote Office, especialmente Excel e PowerPoint;",
-          "position": 16,
-          "source": "description",
-          "mandatory": true,
-          "requirementType": "mandatory",
-          "category": "technical",
-          "skill": "Dados/BI",
-          "subskill": "Excel",
-          "skills": [
-            {
-              "skill": "Dados/BI",
-              "subskill": "Excel",
-              "profileSkillId": "data"
-            }
-          ],
-          "profileSkillIds": [
-            "data"
-          ],
-          "unmappedSkillCount": 0,
-          "relation": "single",
-          "level": 2,
-          "levelLabel": "intermediário",
-          "minYears": null,
-          "transferable": true
-        },
-        {
-          "text": "Boa redação para elaboração de comunicados, apresentações e relatórios;",
-          "position": 17,
-          "source": "description",
-          "mandatory": true,
-          "requirementType": "mandatory",
-          "category": "other",
-          "skill": null,
-          "subskill": null,
-          "skills": [],
-          "profileSkillIds": [],
-          "unmappedSkillCount": 0,
-          "relation": "single",
-          "level": null,
-          "levelLabel": null,
-          "minYears": null,
-          "transferable": false
-        },
-        {
-          "text": "Disponibilidade para participar de atividades externas e eventos, quando necessário.",
-          "position": 18,
           "source": "description",
           "mandatory": true,
           "requirementType": "mandatory",
@@ -44926,13 +44810,10 @@
       "requirementsSchemaVersion": 2,
       "marketSegment": "core_technology",
       "marketSegmentLabel": "Tecnologia principal",
-      "careerAlignment": "target",
-      "careerAlignmentLabel": "Alinhada ao foco",
-      "careerWeight": 1.0,
-      "requiredSkillIds": [
-        "data",
-        "prod"
-      ],
+      "careerAlignment": "context",
+      "careerAlignmentLabel": "Contexto útil",
+      "careerWeight": 0.15,
+      "requiredSkillIds": [],
       "differentialSkillIds": [
         "data"
       ],
@@ -45001,7 +44882,7 @@
       "auto": true,
       "key": "creditas.gupy.io:12776166",
       "firstSeenAt": "2026-10-26T16:28:58Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:33+00:00",
       "sources": [
         {
           "url": "https://creditas.gupy.io/jobs/12776166",
@@ -45014,7 +44895,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:33+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -47623,12 +47504,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:20.202135+00:00",
+        "checkedAt": "2026-12-22T17:23:30.129095+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4745986005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 70,
@@ -48474,7 +48355,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:11882559",
       "firstSeenAt": "2026-10-29T16:35:32Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/11882559",
@@ -48487,7 +48368,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 98,
       "confidenceLabel": "Alta",
@@ -48767,7 +48648,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:11882553",
       "firstSeenAt": "2026-10-29T16:35:32Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/11882553",
@@ -48780,7 +48661,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -50474,7 +50355,7 @@
       "supersedesSource": "https://www.linkedin.com/jobs/view/4483122042",
       "key": "boards.greenhouse.io/inter/jobs/4740786005",
       "firstSeenAt": "2026-11-02T19:58:07Z",
-      "lastVerifiedAt": "2026-12-21T19:50:20.226545+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:30.147308+00:00",
       "sources": [
         {
           "url": "https://boards.greenhouse.io/inter/jobs/4740786005?gh_jid=4740786005",
@@ -50495,7 +50376,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-21T19:50:20.226545+00:00",
+        "checkedAt": "2026-12-22T17:23:30.147308+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4740786005?gh_jid=4740786005",
         "candidates": [
           {
@@ -50516,7 +50397,7 @@
       "sourceAliases": [
         "linkedin:4483122042"
       ],
-      "lastCheckedAt": "2026-12-21T19:50:20.226545+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:30.147308+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -50948,12 +50829,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:20.253287+00:00",
+        "checkedAt": "2026-12-22T17:23:30.166010+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8932457002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 75,
@@ -52500,7 +52381,7 @@
         "candidates": []
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -53688,7 +53569,7 @@
         "candidates": []
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "confidenceLabel": "Média",
@@ -54172,7 +54053,7 @@
       "auto": true,
       "key": "asaas.gupy.io:12844728",
       "firstSeenAt": "2026-11-16T20:01:48Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://asaas.gupy.io/jobs/12844728",
@@ -54185,7 +54066,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -54571,7 +54452,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:12419801",
       "firstSeenAt": "2026-11-17T18:59:02Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/12419801",
@@ -54584,7 +54465,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -55083,14 +54964,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "fetch_failed",
-        "checkedAt": "2026-12-21T19:50:20.258770+00:00",
+        "checkedAt": "2026-12-22T17:23:30.170258+00:00",
         "discoveryUrl": "https://www.linkedin.com/jobs/view/4491512516",
         "candidates": [],
         "reason": "Candidatas inacessíveis; unicidade não confirmada"
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "confidenceLabel": "Média",
       "requirementsStructured": [
@@ -55728,7 +55609,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 68,
       "confidenceLabel": "Média",
@@ -56029,7 +55910,7 @@
       "auto": true,
       "key": "creditas.gupy.io:12928171",
       "firstSeenAt": "2026-11-23T21:55:49Z",
-      "lastVerifiedAt": "2026-12-21T19:50:24+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://creditas.gupy.io/jobs/12928171",
@@ -56042,7 +55923,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:24+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -56294,7 +56175,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:12863675",
       "firstSeenAt": "2026-11-24T20:29:33Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:34+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/12863675",
@@ -56307,7 +56188,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -56706,12 +56587,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:21.929241+00:00",
+        "checkedAt": "2026-12-22T17:23:31.342120+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8810191002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:34+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 75,
@@ -56897,7 +56778,7 @@
       "auto": true,
       "key": "pagseguro.gupy.io:12601655",
       "firstSeenAt": "2026-11-25T19:44:56Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:35+00:00",
       "sources": [
         {
           "url": "https://pagseguro.gupy.io/jobs/12601655",
@@ -56910,7 +56791,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -57186,12 +57067,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:21.945418+00:00",
+        "checkedAt": "2026-12-22T17:23:31.353958+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4758767005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -58419,12 +58300,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:21.966808+00:00",
+        "checkedAt": "2026-12-22T17:23:31.369638+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4754066005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -58625,12 +58506,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:21.988739+00:00",
+        "checkedAt": "2026-12-22T17:23:31.385893+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4760287005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 73,
@@ -58966,7 +58847,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:12949704",
       "firstSeenAt": "2026-12-10T00:35:00Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:35+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/12949704",
@@ -58979,7 +58860,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -59156,7 +59037,7 @@
       "auto": true,
       "key": "sicredi.gupy.io:13045911",
       "firstSeenAt": "2026-12-17T16:16:33Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:35+00:00",
       "sources": [
         {
           "url": "https://sicredi.gupy.io/jobs/13045911",
@@ -59169,7 +59050,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -59415,7 +59296,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:13039730",
       "firstSeenAt": "2026-12-17T16:16:33Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:35+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/13039730",
@@ -59428,7 +59309,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -59648,7 +59529,7 @@
       "auto": true,
       "key": "sicredi.gupy.io:13030484",
       "firstSeenAt": "2026-12-18T16:03:31Z",
-      "lastVerifiedAt": "2026-12-21T19:50:25+00:00",
+      "lastVerifiedAt": "2026-12-22T17:23:35+00:00",
       "sources": [
         {
           "url": "https://sicredi.gupy.io/jobs/13030484",
@@ -59661,7 +59542,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 98,
       "confidenceLabel": "Alta",
@@ -60159,13 +60040,13 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-21T19:50:22.015617+00:00",
+        "checkedAt": "2026-12-22T17:23:31.407122+00:00",
         "discoveryUrl": "https://www.linkedin.com/jobs/view/4501311501",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no portal"
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-21T19:50:25+00:00",
+      "lastCheckedAt": "2026-12-22T17:23:35+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
