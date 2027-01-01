@@ -1,34 +1,35 @@
 {
   "meta": {
-    "catalogBuiltAt": "2026-12-31T17:42:03+00:00",
-    "total": 167,
-    "added": 0,
-    "verificationAttempted": 53,
-    "lastCheckAttemptAt": "2026-12-31T17:42:03+00:00",
-    "verificationConfirmed": 11,
-    "updatedAt": "2026-12-31T17:41:55Z",
-    "included": 152,
+    "catalogBuiltAt": "2027-01-01T18:15:47+00:00",
+    "total": 173,
+    "added": 6,
+    "verificationAttempted": 49,
+    "lastCheckAttemptAt": "2027-01-01T18:15:47+00:00",
+    "verificationConfirmed": 12,
+    "updatedAt": "2027-01-01T17:58:31Z",
+    "included": 158,
     "excluded": 15,
-    "discovered": 3442,
-    "candidateUrls": 3442,
-    "validated": 112,
-    "rejected": 7,
+    "discovered": 3596,
+    "candidateUrls": 3596,
+    "validated": 118,
+    "rejected": 12,
     "rejectionReasons": {
-      "URL/ID já existente": 7
+      "URL/ID já existente": 7,
+      "cargo fora do recorte técnico": 5
     },
     "needsReview": 14,
-    "pendingValidation": 50,
-    "officialSources": 75,
-    "linkedinFallbacks": 76,
-    "officialCoveragePct": 49.3,
+    "pendingValidation": 55,
+    "officialSources": 76,
+    "linkedinFallbacks": 81,
+    "officialCoveragePct": 48.1,
     "requirementsNormalization": {
       "schemaVersion": 2,
-      "total": 1839,
-      "mandatory": 1226,
-      "differential": 511,
-      "eliminatory": 102,
-      "technicalMapped": 1036,
-      "unmapped": 416
+      "total": 1906,
+      "mandatory": 1277,
+      "differential": 522,
+      "eliminatory": 107,
+      "technicalMapped": 1082,
+      "unmapped": 424
     },
     "catalogRetiredAt": "2026-09-24T03:45:14+00:00",
     "catalogRetired": 1,
@@ -38,26 +39,26 @@
     "marketModel": {
       "version": 1,
       "segments": {
-        "core_technology": 104,
-        "finance_with_technology": 54,
+        "core_technology": 108,
+        "finance_with_technology": 56,
         "market_context": 7,
         "technology_differential": 2
       },
       "alignments": {
-        "target": 121,
+        "target": 127,
         "other_stack": 8,
         "context": 19,
         "adjacent": 19
       },
       "geographies": {
-        "sao_paulo_unverified": 88,
+        "sao_paulo_unverified": 93,
         "unverified": 7,
         "sao_paulo": 58,
         "remote_brazil": 11,
-        "remote_unverified": 1,
+        "remote_unverified": 2,
         "outside_scope": 2
       },
-      "referenceInstitutions": 102
+      "referenceInstitutions": 107
     },
     "indeed": {
       "individualVacanciesEnabled": false,
@@ -66,41 +67,46 @@
     },
     "sourceResolution": {
       "review_required": 1,
-      "pending": 30,
-      "resolved": 3,
-      "fetch_failed": 1
+      "pending": 32,
+      "resolved": 4,
+      "fetch_failed": 4
     },
-    "collectionAdded": 7,
+    "collectionAdded": 18,
     "collectionFunnel": {
-      "discovered": 3442,
-      "scheduled_for_scan": 462,
-      "scanned": 462,
-      "not_scanned": 7,
+      "discovered": 3596,
+      "scheduled_for_scan": 3263,
+      "scanned": 3263,
+      "not_scanned": 323,
       "outcomes": {
-        "rejected": 2968,
-        "retry": 451,
-        "already_known": 7,
-        "accepted": 7,
-        "duplicate": 2,
-        "not_scanned": 7
+        "rejected": 3174,
+        "retry": 68,
+        "already_known": 8,
+        "accepted": 18,
+        "duplicate": 5,
+        "not_scanned": 323
       },
       "reasons": {
-        "recent_rejection": 2964,
+        "entry_level_unconfirmed": 642,
+        "role_irrelevant": 144,
+        "seniority_conflict": 957,
         "geography_review": 6,
-        "url_already_known": 7,
-        "qualified_for_catalog": 7,
+        "url_already_known": 8,
+        "requirements_insufficient": 2,
+        "qualified_for_catalog": 18,
+        "requirements_quality_conflict": 4,
         "requirements_review": 4,
-        "role_irrelevant": 1,
         "duplicate_url": 2,
-        "company_missing": 1,
-        "seniority_conflict": 1,
-        "entry_level_unconfirmed": 1,
-        "fetch_429": 441,
-        "source_budget_exhausted": 7
+        "company_missing": 1380,
+        "outside_geography": 2,
+        "technical_tags_insufficient": 2,
+        "duplicate_requirements": 3,
+        "company_not_target": 41,
+        "source_budget_exhausted": 323,
+        "fetch_429": 58
       },
-      "validatedThisRun": 0,
-      "publishedThisRun": 0,
-      "confirmedThisRun": 0
+      "validatedThisRun": 6,
+      "publishedThisRun": 6,
+      "confirmedThisRun": 1
     },
     "collectionSourceFunnel": {
       "greenhouse": {
@@ -109,63 +115,66 @@
         "already_known": 4,
         "accepted": 7,
         "discovered": 894,
-        "scanned": 11,
+        "scanned": 890,
         "qualified": 7,
-        "conversionPct": 63.6,
-        "averageFetchMs": 2
+        "conversionPct": 0.8,
+        "averageFetchMs": 29
       },
       "ashby": {
-        "rejected": 92,
-        "discovered": 92,
-        "scanned": 0,
+        "rejected": 91,
+        "discovered": 91,
+        "scanned": 91,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": null
+        "averageFetchMs": 26
       },
       "lever": {
         "rejected": 18,
         "discovered": 18,
-        "scanned": 0,
+        "scanned": 18,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": null
+        "averageFetchMs": 3
       },
       "Google Careers": {
         "retry": 2,
         "rejected": 9,
         "duplicate": 2,
         "discovered": 13,
-        "scanned": 2,
+        "scanned": 11,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 622
+        "averageFetchMs": 1358
       },
       "gupy": {
-        "rejected": 1942,
+        "rejected": 1732,
         "already_known": 3,
         "retry": 5,
-        "discovered": 1950,
-        "scanned": 6,
+        "discovered": 1740,
+        "scanned": 1737,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 678
+        "averageFetchMs": 1614
       },
       "company": {
         "rejected": 27,
         "discovered": 27,
-        "scanned": 2,
+        "scanned": 27,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 542
+        "averageFetchMs": 824
       },
       "linkedin": {
-        "retry": 383,
-        "not_scanned": 7,
-        "discovered": 390,
-        "scanned": 383,
-        "qualified": 0,
-        "conversionPct": 0.0,
-        "averageFetchMs": 0
+        "rejected": 417,
+        "accepted": 11,
+        "duplicate": 3,
+        "not_scanned": 323,
+        "already_known": 1,
+        "discovered": 755,
+        "scanned": 431,
+        "qualified": 11,
+        "conversionPct": 2.6,
+        "averageFetchMs": 11888
       },
       "Santander Workday": {
         "retry": 58,
@@ -173,12 +182,28 @@
         "scanned": 58,
         "qualified": 0,
         "conversionPct": 0.0,
-        "averageFetchMs": 35
+        "averageFetchMs": 27
       }
     },
     "sourceHealth": {
-      "updatedAt": "2026-12-31T17:42:02.241635+00:00",
+      "updatedAt": "2027-01-01T18:15:45.205866+00:00",
       "sources": [
+        {
+          "id": "adzuna_br",
+          "enabled": true,
+          "health_status": "degraded",
+          "last_success_at": "2027-01-01T18:15:45.025559+00:00",
+          "metadata": {
+            "role": "discovery",
+            "confidence": "medium",
+            "yield_health": "zero_yield",
+            "last_useful_at": null,
+            "qualified_yield": 0,
+            "transport_health": "healthy",
+            "requires_terms_review": true,
+            "consecutive_zero_yield": 42
+          }
+        },
         {
           "id": "api_br",
           "enabled": false,
@@ -208,29 +233,13 @@
             "transport_health": "disabled",
             "consecutive_zero_yield": 0
           }
-        },
-        {
-          "id": "adzuna_br",
-          "enabled": true,
-          "health_status": "degraded",
-          "last_success_at": "2026-12-31T17:42:01.856551+00:00",
-          "metadata": {
-            "role": "discovery",
-            "confidence": "medium",
-            "yield_health": "zero_yield",
-            "last_useful_at": null,
-            "qualified_yield": 0,
-            "transport_health": "healthy",
-            "requires_terms_review": true,
-            "consecutive_zero_yield": 41
-          }
         }
       ]
     },
     "collectionRequestPolicy": {
-      "network_requests": 53,
-      "rate_limited": 2,
-      "cooldown_skips": 538
+      "network_requests": 2347,
+      "rate_limited": 1,
+      "cooldown_skips": 57
     },
     "companySourceCoverage": {
       "total": 67,
@@ -14378,7 +14387,7 @@
       "company": "BTG Pactual",
       "role": "Engenheiro(a) de Software Junior — Full Stack / Accounting",
       "level": "Júnior",
-      "status": "Possivelmente encerrada",
+      "status": "Encerrada",
       "statusRaw": "Ativa/indexada em 2026",
       "area": "Produto / Negócio",
       "stack": ".NET / C#",
@@ -14410,10 +14419,10 @@
       "source": "https://br.linkedin.com/jobs/view/engenheiro-a-de-software-junior-full-stack-it-accounting-clients-finance-report-at-btg-pactual-4462892770/",
       "key": "linkedin:4462892770",
       "firstSeenAt": null,
-      "lastVerifiedAt": null,
+      "lastVerifiedAt": "2027-01-01T18:15:59+00:00",
       "duplicateOf": null,
       "excluded": false,
-      "qualityScore": 42,
+      "qualityScore": 67,
       "requirementsStructured": [
         {
           "text": "C#",
@@ -14686,10 +14695,10 @@
           "transferable": false
         }
       ],
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
+      "verificationReason": "Anúncio removido (404/410)",
       "validationState": "review",
-      "confidenceLabel": "Baixa",
+      "confidenceLabel": "Média",
       "sourceName": "LinkedIn",
       "sourceProvider": "linkedin",
       "sourceOfficial": false,
@@ -14725,7 +14734,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "review_required",
-        "checkedAt": "2026-12-31T17:42:03.952724+00:00",
+        "checkedAt": "2027-01-01T18:15:47.344013+00:00",
         "discoveryUrl": "https://br.linkedin.com/jobs/view/engenheiro-a-de-software-junior-full-stack-it-accounting-clients-finance-report-at-btg-pactual-4462892770/",
         "candidates": [
           {
@@ -15047,8 +15056,8 @@
           "transferable": false
         }
       ],
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "validationState": "review",
       "confidenceLabel": "Baixa",
       "sourceName": "LinkedIn",
@@ -15089,7 +15098,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.321394+00:00",
+        "checkedAt": "2027-01-01T18:15:47.650617+00:00",
         "discoveryUrl": "https://br.linkedin.com/jobs/view/engenharia-de-software-back-end-assistente-e-j%C3%BAnior-vaga-exclusiva-para-pcd-at-xp-inc-4310494599/",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -23171,8 +23180,8 @@
       "lastVerifiedAt": null,
       "duplicateOf": null,
       "excluded": false,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "requirementsStructured": [
         {
@@ -26673,7 +26682,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -26974,7 +26983,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.446866+00:00",
+        "checkedAt": "2027-01-01T18:15:47.818730+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4726054005?gh_jid=4726054005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -28707,7 +28716,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -28838,7 +28847,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.611635+00:00",
+        "checkedAt": "2027-01-01T18:15:48.059309+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4723994005?gh_jid=4723994005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -29529,7 +29538,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:59+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -29879,7 +29888,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.615931+00:00",
+        "checkedAt": "2027-01-01T18:15:48.065171+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4739789005?gh_jid=4739789005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -29948,14 +29957,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.620902+00:00",
+        "checkedAt": "2027-01-01T18:15:48.071894+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/stone/jobs/8010055003",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -30228,14 +30237,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.790122+00:00",
+        "checkedAt": "2027-01-01T18:15:48.305490+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/stone/jobs/7827757003",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 70,
       "confidenceLabel": "Média",
@@ -30513,7 +30522,7 @@
       "excluded": false,
       "validationState": "pending",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "HTTP 403; não confirma encerramento",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -30759,7 +30768,7 @@
       "institutionWeight": 1.25,
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.825165+00:00",
+        "checkedAt": "2027-01-01T18:15:48.352413+00:00",
         "discoveryUrl": "https://carreiras.btgpactual.com/vagas?gh_jid=6164513004",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -30856,7 +30865,7 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.847190+00:00",
+        "checkedAt": "2027-01-01T18:15:48.382239+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8774288002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
@@ -30866,7 +30875,7 @@
       "sourceAliases": [
         "linkedin:4462487120"
       ],
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -31342,14 +31351,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.851430+00:00",
+        "checkedAt": "2027-01-01T18:15:48.387810+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8867814002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -31636,14 +31645,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.864432+00:00",
+        "checkedAt": "2027-01-01T18:15:48.405556+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8836938002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:10+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -32045,14 +32054,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.875847+00:00",
+        "checkedAt": "2027-01-01T18:15:48.421566+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8811996002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -32329,14 +32338,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.888872+00:00",
+        "checkedAt": "2027-01-01T18:15:48.439315+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8843085002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -33187,14 +33196,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.899038+00:00",
+        "checkedAt": "2027-01-01T18:15:48.453338+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8839562002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -33526,7 +33535,7 @@
       "auto": true,
       "key": "job-boards.greenhouse.io/xpinc/jobs/7927229002",
       "firstSeenAt": "2026-10-13T12:31:35Z",
-      "lastVerifiedAt": "2026-12-31T17:42:04.907560+00:00",
+      "lastVerifiedAt": "2027-01-01T18:15:48.465207+00:00",
       "sources": [
         {
           "url": "https://job-boards.greenhouse.io/xpinc/jobs/7927229002",
@@ -33540,7 +33549,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-31T17:42:04.907560+00:00",
+        "checkedAt": "2027-01-01T18:15:48.465207+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/7927229002",
         "candidates": [
           {
@@ -33559,7 +33568,7 @@
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:04.907560+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:48.465207+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -33899,14 +33908,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.946833+00:00",
+        "checkedAt": "2027-01-01T18:15:48.519479+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8147533002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
@@ -34248,14 +34257,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.948022+00:00",
+        "checkedAt": "2027-01-01T18:15:48.520941+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8875109002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 75,
       "confidenceLabel": "Média",
@@ -34709,7 +34718,7 @@
       "auto": true,
       "key": "job-boards.greenhouse.io/xpinc/jobs/8639452002",
       "firstSeenAt": "2026-10-13T12:31:35Z",
-      "lastVerifiedAt": "2026-12-31T17:42:04.958993+00:00",
+      "lastVerifiedAt": "2027-01-01T18:15:48.535888+00:00",
       "sources": [
         {
           "url": "https://job-boards.greenhouse.io/xpinc/jobs/8639452002",
@@ -34723,7 +34732,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-31T17:42:04.958993+00:00",
+        "checkedAt": "2027-01-01T18:15:48.535888+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8639452002",
         "candidates": [
           {
@@ -34742,7 +34751,7 @@
       },
       "reviewRequired": false,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:04.958993+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:48.535888+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -35036,14 +35045,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.989671+00:00",
+        "checkedAt": "2027-01-01T18:15:48.579585+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8802620002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 58,
       "confidenceLabel": "Baixa",
@@ -35220,14 +35229,14 @@
       "validationState": "review",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:04.998727+00:00",
+        "checkedAt": "2027-01-01T18:15:48.591869+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4733675005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
       "reviewRequired": true,
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 53,
       "confidenceLabel": "Baixa",
@@ -37101,12 +37110,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:05.231742+00:00",
+        "checkedAt": "2027-01-01T18:15:48.835646+00:00",
         "discoveryUrl": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/SAO-PAULO/IT-Analyst-I--QA-_Req1615266",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no Workday"
       },
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "HTTP 429; não confirma encerramento",
       "duplicateOf": null,
       "qualityScore": 60,
@@ -39827,8 +39836,8 @@
       "lastCheckedAt": "2026-12-25T17:13:54+00:00",
       "verificationReason": "Prazo expirado",
       "duplicateOf": null,
-      "qualityScore": 98,
-      "confidenceLabel": "Alta",
+      "qualityScore": 73,
+      "confidenceLabel": "Média",
       "requirementsStructured": [
         {
           "text": "Cursos: Analise e Desenvolvimento de Sistemas, Analista de Sistemas, Engenharia de Software, Matemática e afins.",
@@ -42211,12 +42220,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:08.038113+00:00",
+        "checkedAt": "2027-01-01T18:15:53.222628+00:00",
         "discoveryUrl": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers/job/SAO-PAULO/IT-Analyst-I--Suporte-_Req1627188",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no Workday"
       },
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "HTTP 429; não confirma encerramento",
       "duplicateOf": null,
       "qualityScore": 60,
@@ -43303,12 +43312,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:08.038168+00:00",
+        "checkedAt": "2027-01-01T18:15:53.224044+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4712934005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -44875,7 +44884,7 @@
       "auto": true,
       "key": "creditas.gupy.io:12776166",
       "firstSeenAt": "2026-10-26T16:28:58Z",
-      "lastVerifiedAt": "2026-12-31T17:42:11+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:00+00:00",
       "sources": [
         {
           "url": "https://creditas.gupy.io/jobs/12776166",
@@ -44888,7 +44897,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -47497,12 +47506,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:08.059081+00:00",
+        "checkedAt": "2027-01-01T18:15:53.251826+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4745986005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:00+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 70,
@@ -50348,7 +50357,7 @@
       "supersedesSource": "https://www.linkedin.com/jobs/view/4483122042",
       "key": "boards.greenhouse.io/inter/jobs/4740786005",
       "firstSeenAt": "2026-11-02T19:58:07Z",
-      "lastVerifiedAt": "2026-12-31T17:42:08.077792+00:00",
+      "lastVerifiedAt": "2027-01-01T18:15:53.276968+00:00",
       "sources": [
         {
           "url": "https://boards.greenhouse.io/inter/jobs/4740786005?gh_jid=4740786005",
@@ -50369,7 +50378,7 @@
       "validationState": "confirmed",
       "sourceResolution": {
         "state": "resolved",
-        "checkedAt": "2026-12-31T17:42:08.077792+00:00",
+        "checkedAt": "2027-01-01T18:15:53.276968+00:00",
         "discoveryUrl": "https://boards.greenhouse.io/inter/jobs/4740786005?gh_jid=4740786005",
         "candidates": [
           {
@@ -50390,7 +50399,7 @@
       "sourceAliases": [
         "linkedin:4483122042"
       ],
-      "lastCheckedAt": "2026-12-31T17:42:08.077792+00:00",
+      "lastCheckedAt": "2027-01-01T18:15:53.276968+00:00",
       "verificationReason": "Feed público oficial contém a vaga correspondente",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -50822,12 +50831,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:08.096551+00:00",
+        "checkedAt": "2027-01-01T18:15:53.304085+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8932457002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 75,
@@ -52374,8 +52383,8 @@
         "candidates": []
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
       "requirementsStructured": [
@@ -53562,8 +53571,8 @@
         "candidates": []
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "confidenceLabel": "Média",
       "requirementsStructured": [
@@ -54046,7 +54055,7 @@
       "auto": true,
       "key": "asaas.gupy.io:12844728",
       "firstSeenAt": "2026-11-16T20:01:48Z",
-      "lastVerifiedAt": "2026-12-31T17:42:11+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:01+00:00",
       "sources": [
         {
           "url": "https://asaas.gupy.io/jobs/12844728",
@@ -54059,7 +54068,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:11+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -54445,7 +54454,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:12419801",
       "firstSeenAt": "2026-11-17T18:59:02Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:01+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/12419801",
@@ -54458,7 +54467,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -54957,7 +54966,7 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "fetch_failed",
-        "checkedAt": "2026-12-31T17:42:08.100852+00:00",
+        "checkedAt": "2027-01-01T18:15:53.309749+00:00",
         "discoveryUrl": "https://www.linkedin.com/jobs/view/4491512516",
         "candidates": [
           {
@@ -54974,7 +54983,7 @@
         "reason": "Candidatas inacessíveis; unicidade não confirmada"
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 62,
       "confidenceLabel": "Média",
@@ -55914,7 +55923,7 @@
       "auto": true,
       "key": "creditas.gupy.io:12928171",
       "firstSeenAt": "2026-11-23T21:55:49Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:01+00:00",
       "sources": [
         {
           "url": "https://creditas.gupy.io/jobs/12928171",
@@ -55927,7 +55936,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 100,
       "confidenceLabel": "Alta",
@@ -56591,12 +56600,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:09.331672+00:00",
+        "checkedAt": "2027-01-01T18:15:55.020334+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/xpinc/jobs/8810191002",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 75,
@@ -57071,12 +57080,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:09.343418+00:00",
+        "checkedAt": "2027-01-01T18:15:55.036531+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4758767005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -58304,12 +58313,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:09.359542+00:00",
+        "checkedAt": "2027-01-01T18:15:55.058537+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4754066005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 68,
@@ -58510,12 +58519,12 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:09.376423+00:00",
+        "checkedAt": "2027-01-01T18:15:55.081370+00:00",
         "discoveryUrl": "https://job-boards.greenhouse.io/c6bank/jobs/4760287005",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no feed oficial"
       },
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "duplicateOf": null,
       "qualityScore": 73,
@@ -58851,7 +58860,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:12949704",
       "firstSeenAt": "2026-12-10T00:35:00Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:01+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/12949704",
@@ -58864,7 +58873,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -59041,7 +59050,7 @@
       "auto": true,
       "key": "sicredi.gupy.io:13045911",
       "firstSeenAt": "2026-12-17T16:16:33Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:01+00:00",
       "sources": [
         {
           "url": "https://sicredi.gupy.io/jobs/13045911",
@@ -59054,7 +59063,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:01+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 95,
       "confidenceLabel": "Alta",
@@ -59300,7 +59309,7 @@
       "auto": true,
       "key": "abcbrasil.gupy.io:13039730",
       "firstSeenAt": "2026-12-17T16:16:33Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:02+00:00",
       "sources": [
         {
           "url": "https://abcbrasil.gupy.io/jobs/13039730",
@@ -59313,7 +59322,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 93,
       "confidenceLabel": "Alta",
@@ -59533,7 +59542,7 @@
       "auto": true,
       "key": "sicredi.gupy.io:13030484",
       "firstSeenAt": "2026-12-18T16:03:31Z",
-      "lastVerifiedAt": "2026-12-31T17:42:12+00:00",
+      "lastVerifiedAt": "2027-01-01T18:16:02+00:00",
       "sources": [
         {
           "url": "https://sicredi.gupy.io/jobs/13030484",
@@ -59546,7 +59555,7 @@
       "excluded": false,
       "validationState": "confirmed",
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
       "verificationReason": "JobPosting correspondente e válido",
       "qualityScore": 98,
       "confidenceLabel": "Alta",
@@ -60044,14 +60053,14 @@
       "validationState": "pending",
       "sourceResolution": {
         "state": "pending",
-        "checkedAt": "2026-12-31T17:42:09.397377+00:00",
+        "checkedAt": "2027-01-01T18:15:55.109579+00:00",
         "discoveryUrl": "https://www.linkedin.com/jobs/view/4501311501",
         "candidates": [],
         "reason": "Nenhuma correspondência suficiente no portal"
       },
       "duplicateOf": null,
-      "lastCheckedAt": "2026-12-31T17:42:12+00:00",
-      "verificationReason": "HTTP 429; não confirma encerramento",
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
       "qualityScore": 60,
       "confidenceLabel": "Média",
       "requirementsStructured": [
@@ -60513,6 +60522,2408 @@
       "geographyLabel": "São Paulo",
       "geographyEligible": true,
       "geographyWeight": 1.0,
+      "institutionTier": "reference",
+      "institutionTierLabel": "Instituição de referência",
+      "institutionWeight": 1.25
+    },
+    {
+      "id": 493,
+      "company": "Santander Brasil",
+      "role": "BRA Data Management Spec I",
+      "level": "Júnior / entrada",
+      "status": "Possivelmente encerrada",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Dados & Analytics",
+      "stack": "Python",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "Python",
+        "SQL",
+        "Dados/BI",
+        "Automação",
+        "Crédito/Risco"
+      ],
+      "requirements": [
+        "Ensino superior completo ou em andamento em Tecnologia da Informação, Ciência de Dados, Sistemas de Informação, Engenharia, Administração, Economia ou áreas correlatas.",
+        "Conhecimentos básicos de Governança de Dados, Gestão de Dados ou Gestão de Riscos e Controles.",
+        "Conhecimento de conceitos relacionados a catálogo de dados, metadados, dicionário de dados e Data Lineage.",
+        "Conhecimento no Pacote Officce e familiaridade com análise, tratamento e consolidação de dados.",
+        "Capacidade de organização, acompanhamento de atividades, documentação de processos e controle de prazos.",
+        "Experiência anterior, inclusive em estágios ou projetos acadêmicos, com Governança de Dados, Qualidade de Dados, Gestão de Riscos ou Controles Internos.",
+        "Conhecimento de frameworks e boas práticas como DAMA-DMBOK, DCAM e BCBS 239",
+        "Experiência com ferramentas de catalogação, gestão de metadados, qualidade de dados ou plataformas de dados.",
+        "Conhecimento de ferramentas como Databricks, Power Automate, Power BI, Python e SQL.",
+        "Experiência com desenvolvimento de dashboards e automação de controles.",
+        "Familiaridade com metodologias ágeis e ferramentas de acompanhamento de projetos."
+      ],
+      "requirementsExtractionMethod": "technical_bullets",
+      "responsibilities": [],
+      "differentials": [],
+      "location": null,
+      "modality": null,
+      "publishedAt": null,
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "LinkedIn",
+      "sourceProvider": "linkedin",
+      "sourceOfficial": false,
+      "sourcePriority": 1,
+      "sourceStructured": false,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://www.linkedin.com/jobs/view/4507088514",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4507088514",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": null,
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/jobs/view/4507088514",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "pending",
+      "sourceResolution": {
+        "state": "fetch_failed",
+        "checkedAt": "2027-01-01T18:15:55.657986+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4507088514",
+        "candidates": [],
+        "reason": "Detalhes Workday inacessíveis; unicidade não confirmada"
+      },
+      "duplicateOf": null,
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
+      "qualityScore": 55,
+      "confidenceLabel": "Baixa",
+      "requirementsStructured": [
+        {
+          "text": "Ensino superior completo ou em andamento em Tecnologia da Informação, Ciência de Dados, Sistemas de Informação, Engenharia, Administração, Economia ou áreas correlatas.",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "eliminatory",
+          "category": "education",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimentos básicos de Governança de Dados, Gestão de Dados ou Gestão de Riscos e Controles.",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de conceitos relacionados a catálogo de dados, metadados, dicionário de dados e Data Lineage.",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento no Pacote Officce e familiaridade com análise, tratamento e consolidação de dados.",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Capacidade de organização, acompanhamento de atividades, documentação de processos e controle de prazos.",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "behavioral",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Experiência anterior, inclusive em estágios ou projetos acadêmicos, com Governança de Dados, Qualidade de Dados, Gestão de Riscos ou Controles Internos.",
+          "position": 5,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de frameworks e boas práticas como DAMA-DMBOK, DCAM e BCBS 239",
+          "position": 6,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Experiência com ferramentas de catalogação, gestão de metadados, qualidade de dados ou plataformas de dados.",
+          "position": 7,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de ferramentas como Databricks, Power Automate, Power BI, Python e SQL.",
+          "position": 8,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": "Power BI",
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": "Power BI",
+              "profileSkillId": "data"
+            },
+            {
+              "skill": "Dados/BI",
+              "subskill": "Databricks",
+              "profileSkillId": "data"
+            },
+            {
+              "skill": "Python",
+              "subskill": null,
+              "profileSkillId": "python"
+            },
+            {
+              "skill": "SQL",
+              "subskill": null,
+              "profileSkillId": "sql"
+            }
+          ],
+          "profileSkillIds": [
+            "data",
+            "python",
+            "sql"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Experiência com desenvolvimento de dashboards e automação de controles.",
+          "position": 9,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Automação",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Automação",
+              "subskill": null,
+              "profileSkillId": "auto"
+            }
+          ],
+          "profileSkillIds": [
+            "auto"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Familiaridade com metodologias ágeis e ferramentas de acompanhamento de projetos.",
+          "position": 10,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Métodos ágeis",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Métodos ágeis",
+              "subskill": null,
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": false
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "finance_with_technology",
+      "marketSegmentLabel": "Negócio financeiro com tecnologia",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.7,
+      "requiredSkillIds": [
+        "auto",
+        "data",
+        "python",
+        "sql"
+      ],
+      "differentialSkillIds": [],
+      "geographyScope": "sao_paulo_unverified",
+      "geographyLabel": "Busca São Paulo · local a confirmar",
+      "geographyEligible": true,
+      "geographyWeight": 0.7,
+      "institutionTier": "reference",
+      "institutionTierLabel": "Instituição de referência",
+      "institutionWeight": 1.25
+    },
+    {
+      "id": 494,
+      "company": "Itaú Unibanco",
+      "role": "Engenharia de Software Backend Jr (Java/Python/AWS) | Exclusiva PCD",
+      "level": "Júnior / entrada",
+      "status": "Possivelmente encerrada",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Backend",
+      "stack": "Python",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "Python",
+        "Java",
+        "AWS",
+        "Microsserviços",
+        "Mensageria",
+        "Observabilidade",
+        "Cloud",
+        "Terraform/IaC",
+        "Dados/BI",
+        "IA/ML",
+        "Segurança",
+        "Troubleshooting/Produção"
+      ],
+      "requirements": [
+        "Java e Spring Boot para desenvolvimento de aplicações e microsserviços.",
+        "Python, principalmente para desenvolvimento de funções Lambda.",
+        "Boa base de lógica de programação.",
+        "Conhecimento de padrões e boas práticas de desenvolvimento de software.",
+        "Conhecimento ou familiaridade com arquitetura de microsserviços.",
+        "Contato com arquitetura orientada a eventos.",
+        "Conhecimento de mensageria, incluindo Kafka.",
+        "Conhecimento de AWS (terraform, S3, DynamoDB, SQS, SNS).",
+        "Familiaridade com ferramentas de monitoramento e observabilidade.",
+        "Capacidade de apoiar diagnósticos, análise de incidentes e troubleshooting.",
+        "Familiaridade com ferramentas de IA aplicadas ao desenvolvimento de software (Desenvolvimento assistido por IA)."
+      ],
+      "requirementsExtractionMethod": "section",
+      "responsibilities": [
+        "Estamos em busca de uma Pessoa Engenheira de Software Júnior | Exclusiva PCD , para atuar em uma squad responsável pelo armazenamento de documentos na plataforma de gestão de conteúdos do banco .",
+        "A comunidade de Experiência e Inteligência de Conteúdos é responsável pela gestão e pelo armazenamento de documentos de clientes do banco.",
+        "A plataforma atende diferentes jornadas e produtos bancários, incluindo abertura de contas e contratação de serviços, permitindo que os documentos sejam armazenados e posteriormente consultados.",
+        "Trata-se de uma plataforma desenvolvida internamente, com grande volume de dados e alta escalabilidade, responsável pelo armazenamento de mais de 40 bilhões de conteúdos.",
+        "A estrutura conta com diferentes squads, sendo que a posição atuará especificamente na equipe responsável pela camada de armazenamento da plataforma.",
+        "Como será o dia a dia da pessoa:",
+        "O principal desafio está relacionado ao desenvolvimento, à evolução e à sustentação dos sistemas que compõem essa estrutura, considerando o alto volume de informações processadas e armazenadas.",
+        "SUA MISSÃO VAI SER",
+        "Desenvolver e manter aplicações utilizando Java, Spring Boot e Python.",
+        "Atuar na construção e manutenção de microsserviços.",
+        "Apoiar o desenvolvimento de funções Lambda utilizando Python.",
+        "Participar do refinamento de demandas e do entendimento dos requisitos técnicos.",
+        "Contribuir para o desenho e a implementação de soluções, respeitando os padrões de desenvolvimento adotados pelo time.",
+        "Trabalhar com soluções baseadas em eventos e mensageria.",
+        "Apoiar a sustentação dos sistemas e o acompanhamento da operação.",
+        "Investigar incidentes, identificar possíveis causas e contribuir para a resolução de problemas.",
+        "Utilizar ferramentas de observabilidade e monitoramento para diagnóstico e troubleshooting.",
+        "Trabalhar com ferramentas de IA para apoiar a codificação e outras atividades de desenvolvimento.",
+        "Colaborar com os demais integrantes da squad na evolução e manutenção da plataforma."
+      ],
+      "differentials": [],
+      "location": null,
+      "modality": "Híbrido",
+      "publishedAt": null,
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "LinkedIn",
+      "sourceProvider": "linkedin",
+      "sourceOfficial": false,
+      "sourcePriority": 1,
+      "sourceStructured": false,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://www.linkedin.com/jobs/view/4505310072",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4505310072",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": null,
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/jobs/view/4505310072",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "pending",
+      "sourceResolution": {
+        "state": "pending",
+        "checkedAt": "2027-01-01T18:15:56.326935+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4505310072",
+        "candidates": [],
+        "reason": "Nenhuma correspondência suficiente no portal"
+      },
+      "duplicateOf": null,
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
+      "qualityScore": 60,
+      "confidenceLabel": "Média",
+      "requirementsStructured": [
+        {
+          "text": "Java e Spring Boot para desenvolvimento de aplicações e microsserviços.",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Java",
+          "subskill": "Spring Boot",
+          "skills": [
+            {
+              "skill": "Java",
+              "subskill": "Spring Boot",
+              "profileSkillId": "spring"
+            },
+            {
+              "skill": "Microsserviços",
+              "subskill": null,
+              "profileSkillId": "micro"
+            },
+            {
+              "skill": "Java",
+              "subskill": null,
+              "profileSkillId": "java"
+            }
+          ],
+          "profileSkillIds": [
+            "spring",
+            "micro",
+            "java"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Python, principalmente para desenvolvimento de funções Lambda.",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "AWS",
+          "subskill": "AWS Lambda",
+          "skills": [
+            {
+              "skill": "AWS",
+              "subskill": "AWS Lambda",
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "Python",
+              "subskill": null,
+              "profileSkillId": "python"
+            }
+          ],
+          "profileSkillIds": [
+            "aws",
+            "python"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Boa base de lógica de programação.",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Design de software",
+          "subskill": "POO/Design",
+          "skills": [
+            {
+              "skill": "Design de software",
+              "subskill": "POO/Design",
+              "profileSkillId": "design"
+            }
+          ],
+          "profileSkillIds": [
+            "design"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de padrões e boas práticas de desenvolvimento de software.",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento ou familiaridade com arquitetura de microsserviços.",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Microsserviços",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Microsserviços",
+              "subskill": null,
+              "profileSkillId": "micro"
+            }
+          ],
+          "profileSkillIds": [
+            "micro"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Contato com arquitetura orientada a eventos.",
+          "position": 5,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento de mensageria, incluindo Kafka.",
+          "position": 6,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Mensageria",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Mensageria",
+              "subskill": null,
+              "profileSkillId": "msg"
+            }
+          ],
+          "profileSkillIds": [
+            "msg"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de AWS (terraform, S3, DynamoDB, SQS, SNS).",
+          "position": 7,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "AWS",
+          "subskill": "Amazon S3",
+          "skills": [
+            {
+              "skill": "AWS",
+              "subskill": "Amazon S3",
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "AWS",
+              "subskill": "Amazon SQS",
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "AWS",
+              "subskill": "Amazon SNS",
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "AWS",
+              "subskill": null,
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "Infraestrutura como código",
+              "subskill": "Terraform/IaC",
+              "profileSkillId": "iac"
+            },
+            {
+              "skill": "Mensageria",
+              "subskill": null,
+              "profileSkillId": "msg"
+            }
+          ],
+          "profileSkillIds": [
+            "aws",
+            "iac",
+            "msg"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Familiaridade com ferramentas de monitoramento e observabilidade.",
+          "position": 8,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Observabilidade",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Observabilidade",
+              "subskill": null,
+              "profileSkillId": "obs"
+            }
+          ],
+          "profileSkillIds": [
+            "obs"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Capacidade de apoiar diagnósticos, análise de incidentes e troubleshooting.",
+          "position": 9,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Produção",
+          "subskill": "Troubleshooting",
+          "skills": [
+            {
+              "skill": "Produção",
+              "subskill": "Troubleshooting",
+              "profileSkillId": "prod"
+            }
+          ],
+          "profileSkillIds": [
+            "prod"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Familiaridade com ferramentas de IA aplicadas ao desenvolvimento de software (Desenvolvimento assistido por IA).",
+          "position": 10,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "IA/ML",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "IA/ML",
+              "subskill": null,
+              "profileSkillId": "ai"
+            }
+          ],
+          "profileSkillIds": [
+            "ai"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Elegibilidade para vaga afirmativa: confirmar no anúncio",
+          "position": 11,
+          "source": "title",
+          "mandatory": true,
+          "requirementType": "eliminatory",
+          "category": "eligibility",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "core_technology",
+      "marketSegmentLabel": "Tecnologia principal",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.7,
+      "requiredSkillIds": [
+        "ai",
+        "aws",
+        "design",
+        "iac",
+        "java",
+        "micro",
+        "msg",
+        "obs",
+        "prod",
+        "python",
+        "spring"
+      ],
+      "differentialSkillIds": [],
+      "geographyScope": "sao_paulo_unverified",
+      "geographyLabel": "Busca São Paulo · local a confirmar",
+      "geographyEligible": true,
+      "geographyWeight": 0.7,
+      "institutionTier": "reference",
+      "institutionTierLabel": "Instituição de referência",
+      "institutionWeight": 1.25
+    },
+    {
+      "id": 495,
+      "company": "Stone",
+      "role": "[Bayments] Software Engineer Júnior - C#",
+      "level": "Júnior / entrada",
+      "status": "Ativa",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Segurança",
+      "stack": ".NET / C#",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "SQL",
+        ".NET/C#",
+        "JavaScript/Node",
+        "REST/APIs",
+        "Git",
+        "Testes",
+        "AWS",
+        "Kubernetes",
+        "Mensageria",
+        "Cloud",
+        "Linux",
+        "Dados/BI",
+        "Segurança",
+        "Crédito/Risco",
+        "Troubleshooting/Produção"
+      ],
+      "requirements": [
+        "Experiência com desenvolvimento de software em C#;",
+        "Conhecimentos em filas e mensageria;",
+        "Conhecimentos em bancos de dados como MongoDB ou PostgreSQL;",
+        "Conhecimentos básicos de Git, APIs REST e testes de software;",
+        "Conhecimentos em Linux (navegar no terminal, ler logs, entender permissões e processos);"
+      ],
+      "requirementsExtractionMethod": "section",
+      "responsibilities": [
+        "Desenvolver e manter serviços e integrações de uma aplicação (C#/.NET e PHP);",
+        "Investigar e corrigir bugs em fluxos de webhook, notificação e integração;",
+        "Participar de code reviews, cerimônias e da rotina do time;",
+        "Dar suporte aos clientes e investigar alertas das aplicações;",
+        "Evoluir com acompanhamento do time para assumir entregas cada vez mais autônoma;"
+      ],
+      "differentials": [
+        "Conhecimentos em PHP;",
+        "Conhecimentos em React;",
+        "Conhecimentos em Kafka, AWS e Kubernetes/Karavela;",
+        "Vivência com integrações com plataformas externas e webhooks;",
+        "Conhecimento em servidores HTTP (Apache, Nginx, entre outros);",
+        "Inglês técnico para ler documentação de parceiros;"
+      ],
+      "location": "Remoto",
+      "modality": null,
+      "publishedAt": "2026-12-29T09:41:15-05:00",
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "Greenhouse",
+      "sourceProvider": "greenhouse",
+      "sourceOfficial": true,
+      "sourcePriority": 4,
+      "sourceStructured": true,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://job-boards.greenhouse.io/stone/jobs/8238779003",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4507060227",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": "2027-01-01T18:15:56.326985+00:00",
+      "sources": [
+        {
+          "url": "https://job-boards.greenhouse.io/stone/jobs/8238779003",
+          "name": "Greenhouse",
+          "provider": "greenhouse",
+          "official": true,
+          "priority": 4
+        },
+        {
+          "url": "https://www.linkedin.com/jobs/view/4507060227",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "confirmed",
+      "sourceResolution": {
+        "state": "resolved",
+        "checkedAt": "2027-01-01T18:15:56.326985+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4507060227",
+        "candidates": [
+          {
+            "url": "https://job-boards.greenhouse.io/stone/jobs/8238779003",
+            "score": 100.0,
+            "title": "[Bayments] Software Engineer Júnior - C#",
+            "titleSimilarity": 1.0,
+            "requirementCoverage": 1.0,
+            "descriptionCoverage": 1.0,
+            "requirementsConfirmed": true,
+            "location": "Remoto"
+          }
+        ],
+        "reason": "Vaga presente no feed oficial; empresa, título e requisitos correspondentes",
+        "url": "https://job-boards.greenhouse.io/stone/jobs/8238779003"
+      },
+      "lastCheckedAt": "2027-01-01T18:15:56.326985+00:00",
+      "verificationReason": "Feed público oficial contém a vaga correspondente",
+      "duplicateOf": null,
+      "qualityScore": 95,
+      "confidenceLabel": "Alta",
+      "requirementsStructured": [
+        {
+          "text": "Experiência com desenvolvimento de software em C#;",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimentos em filas e mensageria;",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Mensageria",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Mensageria",
+              "subskill": null,
+              "profileSkillId": "msg"
+            }
+          ],
+          "profileSkillIds": [
+            "msg"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimentos em bancos de dados como MongoDB ou PostgreSQL;",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "SQL",
+          "subskill": "PostgreSQL",
+          "skills": [
+            {
+              "skill": "SQL",
+              "subskill": "PostgreSQL",
+              "profileSkillId": "sql"
+            },
+            {
+              "skill": "Banco de dados",
+              "subskill": "MongoDB",
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [
+            "sql"
+          ],
+          "unmappedSkillCount": 1,
+          "relation": "any",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimentos básicos de Git, APIs REST e testes de software;",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "APIs",
+          "subskill": "REST/Integração",
+          "skills": [
+            {
+              "skill": "APIs",
+              "subskill": "REST/Integração",
+              "profileSkillId": "api"
+            },
+            {
+              "skill": "Controle de versão",
+              "subskill": "Git",
+              "profileSkillId": "git"
+            },
+            {
+              "skill": "Testes",
+              "subskill": null,
+              "profileSkillId": "tests"
+            }
+          ],
+          "profileSkillIds": [
+            "api",
+            "git",
+            "tests"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimentos em Linux (navegar no terminal, ler logs, entender permissões e processos);",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Linux",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Linux",
+              "subskill": null,
+              "profileSkillId": "linux"
+            }
+          ],
+          "profileSkillIds": [
+            "linux"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimentos em PHP;",
+          "position": 0,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "PHP",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "PHP",
+              "subskill": null,
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimentos em React;",
+          "position": 1,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "JavaScript",
+          "subskill": "React",
+          "skills": [
+            {
+              "skill": "JavaScript",
+              "subskill": "React",
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimentos em Kafka, AWS e Kubernetes/Karavela;",
+          "position": 2,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "AWS",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "AWS",
+              "subskill": null,
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "Contêineres",
+              "subskill": "Kubernetes",
+              "profileSkillId": "k8s"
+            },
+            {
+              "skill": "Mensageria",
+              "subskill": null,
+              "profileSkillId": "msg"
+            }
+          ],
+          "profileSkillIds": [
+            "aws",
+            "k8s",
+            "msg"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "any",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Vivência com integrações com plataformas externas e webhooks;",
+          "position": 3,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "experience",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em servidores HTTP (Apache, Nginx, entre outros);",
+          "position": 4,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "Java",
+          "subskill": "Servidor de aplicação",
+          "skills": [
+            {
+              "skill": "Java",
+              "subskill": "Servidor de aplicação",
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Inglês técnico para ler documentação de parceiros;",
+          "position": 5,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "language",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "core_technology",
+      "marketSegmentLabel": "Tecnologia principal",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.0,
+      "requiredSkillIds": [
+        "api",
+        "git",
+        "linux",
+        "msg",
+        "sql",
+        "tests"
+      ],
+      "differentialSkillIds": [
+        "aws",
+        "k8s",
+        "msg"
+      ],
+      "geographyScope": "remote_unverified",
+      "geographyLabel": "Remoto · país a confirmar",
+      "geographyEligible": false,
+      "geographyWeight": 0.0,
+      "institutionTier": "reference",
+      "institutionTierLabel": "Instituição de referência",
+      "institutionWeight": 1.25
+    },
+    {
+      "id": 499,
+      "company": "PagBank",
+      "role": "Engenheiro de Dados Jr.",
+      "level": "Júnior / entrada",
+      "status": "Possivelmente encerrada",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Dados & Analytics",
+      "stack": "Python",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "Python",
+        "SQL",
+        "Git",
+        "AWS",
+        "CI/CD",
+        "Mensageria",
+        "Observabilidade",
+        "Cloud",
+        "Dados/BI",
+        "IA/ML"
+      ],
+      "requirements": [
+        "Ensino superior completo em Ciência da Computação, Engenharia, Sistemas de Informação ou áreas correlatas.",
+        "Conhecimento em SQL para construção de consultas, manipulação de dados e entendimento de joins e agregações.",
+        "Conhecimento na construção de processos e fluxos de ETL/ELT.",
+        "Conhecimento em serviços de nuvem AWS, especialmente Amazon S3.",
+        "Conhecimento em Apache Airflow para acompanhamento e suporte a workflows.",
+        "Conhecimento em versionamento de código com Git e noções básicas de CI/CD (Jenkins).",
+        "Conhecimento em utilização de IA.",
+        "Conhecimento em arquitetura do Amazon Redshift ou bancos de dados analíticos.",
+        "Conhecimento em Python aplicado ao processamento e transformação de dados.",
+        "Familiaridade com Power BI ou ferramentas de visualização para disponibilização de indicadores.",
+        "Conhecimento introdutório sobre Apache Kafka ou conceitos de streaming."
+      ],
+      "requirementsExtractionMethod": "technical_bullets",
+      "responsibilities": [],
+      "differentials": [],
+      "location": null,
+      "modality": null,
+      "publishedAt": null,
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "LinkedIn",
+      "sourceProvider": "linkedin",
+      "sourceOfficial": false,
+      "sourcePriority": 1,
+      "sourceStructured": false,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://www.linkedin.com/jobs/view/4499384142",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4499384142",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": null,
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/jobs/view/4499384142",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "pending",
+      "sourceResolution": {
+        "state": "fetch_failed",
+        "checkedAt": "2027-01-01T18:15:56.401211+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4499384142",
+        "candidates": [],
+        "reason": "Candidatas inacessíveis; unicidade não confirmada"
+      },
+      "duplicateOf": null,
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
+      "qualityScore": 55,
+      "confidenceLabel": "Baixa",
+      "requirementsStructured": [
+        {
+          "text": "Ensino superior completo em Ciência da Computação, Engenharia, Sistemas de Informação ou áreas correlatas.",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "eliminatory",
+          "category": "education",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em SQL para construção de consultas, manipulação de dados e entendimento de joins e agregações.",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            },
+            {
+              "skill": "SQL",
+              "subskill": null,
+              "profileSkillId": "sql"
+            }
+          ],
+          "profileSkillIds": [
+            "data",
+            "sql"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento na construção de processos e fluxos de ETL/ELT.",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em serviços de nuvem AWS, especialmente Amazon S3.",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "AWS",
+          "subskill": "Amazon S3",
+          "skills": [
+            {
+              "skill": "AWS",
+              "subskill": "Amazon S3",
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "AWS",
+              "subskill": null,
+              "profileSkillId": "aws"
+            },
+            {
+              "skill": "Cloud",
+              "subskill": null,
+              "profileSkillId": "cloud"
+            }
+          ],
+          "profileSkillIds": [
+            "aws",
+            "cloud"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento em Apache Airflow para acompanhamento e suporte a workflows.",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Java",
+          "subskill": "Servidor de aplicação",
+          "skills": [
+            {
+              "skill": "Java",
+              "subskill": "Servidor de aplicação",
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em versionamento de código com Git e noções básicas de CI/CD (Jenkins).",
+          "position": 5,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "CI/CD",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "CI/CD",
+              "subskill": null,
+              "profileSkillId": "cicd"
+            },
+            {
+              "skill": "Controle de versão",
+              "subskill": "Git",
+              "profileSkillId": "git"
+            }
+          ],
+          "profileSkillIds": [
+            "cicd",
+            "git"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "any",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento em utilização de IA.",
+          "position": 6,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "IA/ML",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "IA/ML",
+              "subskill": null,
+              "profileSkillId": "ai"
+            }
+          ],
+          "profileSkillIds": [
+            "ai"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em arquitetura do Amazon Redshift ou bancos de dados analíticos.",
+          "position": 7,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em Python aplicado ao processamento e transformação de dados.",
+          "position": 8,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Python",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Python",
+              "subskill": null,
+              "profileSkillId": "python"
+            }
+          ],
+          "profileSkillIds": [
+            "python"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Familiaridade com Power BI ou ferramentas de visualização para disponibilização de indicadores.",
+          "position": 9,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": "Power BI",
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": "Power BI",
+              "profileSkillId": "data"
+            },
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "any",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento introdutório sobre Apache Kafka ou conceitos de streaming.",
+          "position": 10,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Java",
+          "subskill": "Servidor de aplicação",
+          "skills": [
+            {
+              "skill": "Java",
+              "subskill": "Servidor de aplicação",
+              "profileSkillId": null
+            },
+            {
+              "skill": "Mensageria",
+              "subskill": null,
+              "profileSkillId": "msg"
+            }
+          ],
+          "profileSkillIds": [
+            "msg"
+          ],
+          "unmappedSkillCount": 1,
+          "relation": "any",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": true
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "core_technology",
+      "marketSegmentLabel": "Tecnologia principal",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.7,
+      "requiredSkillIds": [
+        "ai",
+        "aws",
+        "cicd",
+        "cloud",
+        "data",
+        "git",
+        "msg",
+        "python",
+        "sql"
+      ],
+      "differentialSkillIds": [],
+      "geographyScope": "sao_paulo_unverified",
+      "geographyLabel": "Busca São Paulo · local a confirmar",
+      "geographyEligible": true,
+      "geographyWeight": 0.7,
+      "institutionTier": "reference",
+      "institutionTierLabel": "Instituição de referência",
+      "institutionWeight": 1.25
+    },
+    {
+      "id": 501,
+      "company": "ANBIMA",
+      "role": "Analista de Precificação Júnior",
+      "level": "Júnior / entrada",
+      "status": "Possivelmente encerrada",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Dados & Analytics",
+      "stack": "Python",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "Python",
+        "SQL",
+        "Mensageria",
+        "Dados/BI",
+        "Automação",
+        "IA/ML"
+      ],
+      "requirements": [
+        "Superior em: Economia, Administração, Engenharia, Matemática ou Estatística;",
+        "Conhecimento dos produtos de renda fixa;",
+        "Capacidade de utilizar IA para aumento de produtividade e automação de atividades;",
+        "Experiência com Power BI;",
+        "Conhecimento em bancos de dados SQL;",
+        "Conhecimento em linguagens de programação Python e R."
+      ],
+      "requirementsExtractionMethod": "technical_bullets",
+      "responsibilities": [],
+      "differentials": [],
+      "location": null,
+      "modality": "Híbrido",
+      "publishedAt": null,
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "LinkedIn",
+      "sourceProvider": "linkedin",
+      "sourceOfficial": false,
+      "sourcePriority": 1,
+      "sourceStructured": false,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://www.linkedin.com/jobs/view/4495650605",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4495650605",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": null,
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/jobs/view/4495650605",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "pending",
+      "sourceResolution": {
+        "state": "fetch_failed",
+        "checkedAt": "2027-01-01T18:15:57.700017+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4495650605",
+        "candidates": [],
+        "reason": "Candidatas inacessíveis; unicidade não confirmada"
+      },
+      "duplicateOf": null,
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
+      "qualityScore": 60,
+      "confidenceLabel": "Média",
+      "requirementsStructured": [
+        {
+          "text": "Superior em: Economia, Administração, Engenharia, Matemática ou Estatística;",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": null,
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento dos produtos de renda fixa;",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "domain",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Capacidade de utilizar IA para aumento de produtividade e automação de atividades;",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "IA/ML",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "IA/ML",
+              "subskill": null,
+              "profileSkillId": "ai"
+            },
+            {
+              "skill": "Automação",
+              "subskill": null,
+              "profileSkillId": "auto"
+            }
+          ],
+          "profileSkillIds": [
+            "ai",
+            "auto"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Experiência com Power BI;",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Dados/BI",
+          "subskill": "Power BI",
+          "skills": [
+            {
+              "skill": "Dados/BI",
+              "subskill": "Power BI",
+              "profileSkillId": "data"
+            }
+          ],
+          "profileSkillIds": [
+            "data"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento em bancos de dados SQL;",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "SQL",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "SQL",
+              "subskill": null,
+              "profileSkillId": "sql"
+            }
+          ],
+          "profileSkillIds": [
+            "sql"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento em linguagens de programação Python e R.",
+          "position": 5,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Python",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Python",
+              "subskill": null,
+              "profileSkillId": "python"
+            }
+          ],
+          "profileSkillIds": [
+            "python"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "finance_with_technology",
+      "marketSegmentLabel": "Negócio financeiro com tecnologia",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.7,
+      "requiredSkillIds": [
+        "ai",
+        "auto",
+        "data",
+        "python",
+        "sql"
+      ],
+      "differentialSkillIds": [],
+      "geographyScope": "sao_paulo_unverified",
+      "geographyLabel": "Busca São Paulo · local a confirmar",
+      "geographyEligible": true,
+      "geographyWeight": 0.7,
+      "institutionTier": "ecosystem",
+      "institutionTierLabel": "Ecossistema financeiro",
+      "institutionWeight": 1.0
+    },
+    {
+      "id": 503,
+      "company": "Itaú Unibanco",
+      "role": "Engenharia de Software Fullstack Jr | Exclusiva PCD",
+      "level": "Júnior / entrada",
+      "status": "Possivelmente encerrada",
+      "statusRaw": "Coleta automática em 2027-01-01 — LinkedIn",
+      "area": "Backend",
+      "stack": "Java",
+      "fit": "AUTO — NOVA",
+      "tags": [
+        "Java",
+        "JavaScript/Node",
+        "REST/APIs",
+        "Git",
+        "AWS",
+        "Observabilidade",
+        "Cloud",
+        "IA/ML",
+        "Segurança",
+        "Troubleshooting/Produção"
+      ],
+      "requirements": [
+        "Experiência prévia com desenvolvimento de software.",
+        "Conhecimento em Java e Spring Framework.",
+        "Conhecimento em Angular e/ou React.",
+        "Conhecimento em APIs REST.",
+        "Conhecimento de arquitetura e desenvolvimento de aplicações escaláveis.",
+        "Conhecimentos em AWS.",
+        "Familiaridade com metodologias ágeis (Scrum, Kanban e similares).",
+        "Experiência com Git, Git Flow e processos de Code Review.",
+        "Capacidade de investigação e resolução de problemas através da análise de logs, monitoramento e troubleshooting.",
+        "Formação superior completa ou em andamento em cursos relacionados à Tecnologia."
+      ],
+      "requirementsExtractionMethod": "section",
+      "responsibilities": [
+        "Estamos em busca de uma pessoa Engenheira de Software Fullstack Jr (PCD), para apoiar em demandas de front-end e back-end conforme a necessidade do time.",
+        "Embora a especialidade da área esteja mais concentrada em front-end, os profissionais participam de atividades em diferentes camadas da aplicação, colaborando na evolução de sistemas, manutenção de funcionalidades, correção de problemas e modernização tecnológica.",
+        "Procuramos profissionais que gostem de aprender continuamente, compartilhar conhecimento, trabalhar em equipe e que tenham iniciativa para buscar soluções e evoluir tecnicamente todos os dias.",
+        "Valorizamos pessoas curiosas, engajadas e que utilizam a tecnologia para resolver problemas de negócio, independentemente da ferramenta ou linguagem utilizada.",
+        "Como será o dia a dia da pessoa:",
+        "A pessoa vai trabalhar em conjunto com Tech Leads, profissionais seniores e demais integrantes da squad, recebendo apoio técnico e acompanhamento na evolução das entregas.",
+        "SUA MISSÃO VAI SER",
+        "Atuar em times ágeis e multidisciplinares.",
+        "Desenvolver e manter aplicações Front-end utilizando Angular, React e Next.js",
+        "Apoiar o desenvolvimento de soluções Back-end em Java.",
+        "Participar de iniciativas de modernização tecnológica e evolução de plataformas.",
+        "Trabalhar na criação e evolução de APIs e integrações.",
+        "Utilizar serviços AWS no desenvolvimento das soluções.",
+        "Investigar problemas, analisar logs e atuar na resolução de incidentes.",
+        "Participar de code reviews e contribuir para a qualidade do código.",
+        "Acompanhar todo o ciclo de desenvolvimento de software, desde a definição da solução até implantação e suporte.",
+        "Utilizar Inteligência Artificial como ferramenta de apoio ao desenvolvimento e ganho de produtividade.",
+        "Colaborar ativamente com o time em sessões de compartilhamento de conhecimento e evolução técnica."
+      ],
+      "differentials": [
+        "Conhecimento em Kotlin.",
+        "Experiência com Next.js.",
+        "Vivência com Datadog ou ferramentas de observabilidade.",
+        "Experiência com integrações via API.",
+        "Familiaridade com ferramentas de Inteligência Artificial aplicadas ao desenvolvimento de software."
+      ],
+      "location": null,
+      "modality": "Híbrido",
+      "publishedAt": null,
+      "validThrough": null,
+      "searchScopeLocation": "São Paulo",
+      "sourceName": "LinkedIn",
+      "sourceProvider": "linkedin",
+      "sourceOfficial": false,
+      "sourcePriority": 1,
+      "sourceStructured": false,
+      "reason": "Coletada automaticamente em LinkedIn. A vaga passou pelos filtros de nível, tecnologia, empresa-alvo ou contexto financeiro e duplicidade por exigências; revise o anúncio original antes de se candidatar.",
+      "source": "https://www.linkedin.com/jobs/view/4498301689",
+      "collectedAt": "2027-01-01T17:58:31Z",
+      "auto": true,
+      "key": "linkedin:4498301689",
+      "firstSeenAt": "2027-01-01T17:58:31Z",
+      "lastVerifiedAt": null,
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/jobs/view/4498301689",
+          "name": "LinkedIn",
+          "provider": "linkedin",
+          "official": false,
+          "priority": 1
+        }
+      ],
+      "excluded": false,
+      "validationState": "pending",
+      "sourceResolution": {
+        "state": "pending",
+        "checkedAt": "2027-01-01T18:15:59.171146+00:00",
+        "discoveryUrl": "https://www.linkedin.com/jobs/view/4498301689",
+        "candidates": [],
+        "reason": "Nenhuma correspondência suficiente no portal"
+      },
+      "duplicateOf": null,
+      "lastCheckedAt": "2027-01-01T18:16:02+00:00",
+      "verificationReason": "Página acessível, sem evidência suficiente de vaga aberta",
+      "qualityScore": 62,
+      "confidenceLabel": "Média",
+      "requirementsStructured": [
+        {
+          "text": "Experiência prévia com desenvolvimento de software.",
+          "position": 0,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em Java e Spring Framework.",
+          "position": 1,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Java",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Java",
+              "subskill": null,
+              "profileSkillId": "java"
+            }
+          ],
+          "profileSkillIds": [
+            "java"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em Angular e/ou React.",
+          "position": 2,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "JavaScript",
+          "subskill": "React",
+          "skills": [
+            {
+              "skill": "JavaScript",
+              "subskill": "React",
+              "profileSkillId": null
+            },
+            {
+              "skill": "JavaScript",
+              "subskill": "Angular",
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 2,
+          "relation": "any",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em APIs REST.",
+          "position": 3,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "APIs",
+          "subskill": "REST/Integração",
+          "skills": [
+            {
+              "skill": "APIs",
+              "subskill": "REST/Integração",
+              "profileSkillId": "api"
+            }
+          ],
+          "profileSkillIds": [
+            "api"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Conhecimento de arquitetura e desenvolvimento de aplicações escaláveis.",
+          "position": 4,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimentos em AWS.",
+          "position": 5,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "AWS",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "AWS",
+              "subskill": null,
+              "profileSkillId": "aws"
+            }
+          ],
+          "profileSkillIds": [
+            "aws"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Familiaridade com metodologias ágeis (Scrum, Kanban e similares).",
+          "position": 6,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Métodos ágeis",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Métodos ágeis",
+              "subskill": null,
+              "profileSkillId": null
+            }
+          ],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 1,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Experiência com Git, Git Flow e processos de Code Review.",
+          "position": 7,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Controle de versão",
+          "subskill": "Git",
+          "skills": [
+            {
+              "skill": "Controle de versão",
+              "subskill": "Git",
+              "profileSkillId": "git"
+            },
+            {
+              "skill": "Design de software",
+              "subskill": "POO/Design",
+              "profileSkillId": "design"
+            }
+          ],
+          "profileSkillIds": [
+            "git",
+            "design"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Capacidade de investigação e resolução de problemas através da análise de logs, monitoramento e troubleshooting.",
+          "position": 8,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "mandatory",
+          "category": "technical",
+          "skill": "Produção",
+          "subskill": "Troubleshooting",
+          "skills": [
+            {
+              "skill": "Produção",
+              "subskill": "Troubleshooting",
+              "profileSkillId": "prod"
+            },
+            {
+              "skill": "Observabilidade",
+              "subskill": null,
+              "profileSkillId": "obs"
+            }
+          ],
+          "profileSkillIds": [
+            "prod",
+            "obs"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "all",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Formação superior completa ou em andamento em cursos relacionados à Tecnologia.",
+          "position": 9,
+          "source": "description",
+          "mandatory": true,
+          "requirementType": "eliminatory",
+          "category": "education",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Conhecimento em Kotlin.",
+          "position": 0,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "other",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Experiência com Next.js.",
+          "position": 1,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "experience",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Vivência com Datadog ou ferramentas de observabilidade.",
+          "position": 2,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "Observabilidade",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "Observabilidade",
+              "subskill": null,
+              "profileSkillId": "obs"
+            }
+          ],
+          "profileSkillIds": [
+            "obs"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Experiência com integrações via API.",
+          "position": 3,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "APIs",
+          "subskill": "REST/Integração",
+          "skills": [
+            {
+              "skill": "APIs",
+              "subskill": "REST/Integração",
+              "profileSkillId": "api"
+            }
+          ],
+          "profileSkillIds": [
+            "api"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": true
+        },
+        {
+          "text": "Familiaridade com ferramentas de Inteligência Artificial aplicadas ao desenvolvimento de software.",
+          "position": 4,
+          "source": "description",
+          "mandatory": false,
+          "requirementType": "differential",
+          "category": "technical",
+          "skill": "IA/ML",
+          "subskill": null,
+          "skills": [
+            {
+              "skill": "IA/ML",
+              "subskill": null,
+              "profileSkillId": "ai"
+            }
+          ],
+          "profileSkillIds": [
+            "ai"
+          ],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": 1,
+          "levelLabel": "básico",
+          "minYears": null,
+          "transferable": false
+        },
+        {
+          "text": "Elegibilidade para vaga afirmativa: confirmar no anúncio",
+          "position": 10,
+          "source": "title",
+          "mandatory": true,
+          "requirementType": "eliminatory",
+          "category": "eligibility",
+          "skill": null,
+          "subskill": null,
+          "skills": [],
+          "profileSkillIds": [],
+          "unmappedSkillCount": 0,
+          "relation": "single",
+          "level": null,
+          "levelLabel": null,
+          "minYears": null,
+          "transferable": false
+        }
+      ],
+      "requirementsSchemaVersion": 2,
+      "marketSegment": "core_technology",
+      "marketSegmentLabel": "Tecnologia principal",
+      "careerAlignment": "target",
+      "careerAlignmentLabel": "Alinhada ao foco",
+      "careerWeight": 0.7,
+      "requiredSkillIds": [
+        "api",
+        "aws",
+        "design",
+        "git",
+        "java",
+        "obs",
+        "prod"
+      ],
+      "differentialSkillIds": [
+        "ai",
+        "api",
+        "obs"
+      ],
+      "geographyScope": "sao_paulo_unverified",
+      "geographyLabel": "Busca São Paulo · local a confirmar",
+      "geographyEligible": true,
+      "geographyWeight": 0.7,
       "institutionTier": "reference",
       "institutionTierLabel": "Instituição de referência",
       "institutionWeight": 1.25
